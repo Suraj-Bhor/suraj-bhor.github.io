@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-6-3.csv"]=[["Year", "Percentage of expenditure on health as compared to Total expenditure of State", "Percentage of expenditure on health as compared to GSDP"], ["2016-17", "3.99", "0.65"], ["2017-18", "5.02", "0.71"], ["2018-19", "5.04", "0.77"], ["2019-20", "4.75", "0.71"], ["2020-21", "5.94", "0.97"], ["2021-22", "6.00", "0.93"]];

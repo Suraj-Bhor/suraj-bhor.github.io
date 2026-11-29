@@ -1,0 +1,1 @@
+window.csvPreview["chart-2-6.csv"]=[["Specialists", "Number of CHCs"], ["Medicine", "13"], ["Surgery", "13"], ["O&G", "9"], ["Pediatrics", "9"]];

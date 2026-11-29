@@ -1,0 +1,1 @@
+window.csvPreview["chart-7-3.csv"]=[["Hospital", "Average Length of Stay (Days)"], ["Nagaon", "2.84"], ["Kokrajhar", "3.32"], ["Tinsukia", "3.19"], ["Hailakandi", "1.17"], ["Diphu", "5.85"]];

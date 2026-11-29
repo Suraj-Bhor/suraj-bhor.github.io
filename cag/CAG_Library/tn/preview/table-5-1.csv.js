@@ -1,0 +1,1 @@
+window.csvPreview["table-5-1.csv"]=[["Number of\nISM colleges", "Siddha", "Ayurveda", "Unani", "Yoga and\nNaturopathy", "Homoeo-\npathy", "Total"], ["Government", "2", "1", "1", "2", "1", "7"], ["Self-financing", "11", "6", "0", "16", "11", "44"], ["Total", "13", "7", "1", "18", "12", "51"]];

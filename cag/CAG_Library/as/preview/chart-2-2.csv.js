@@ -1,0 +1,1 @@
+window.csvPreview["chart-2-2.csv"]=[["Object head", "Budget (₹ in crore)", "Expenditure (₹ in crore)", "Savings (₹ in crore)"], ["Materials and Supplies", "600.25", "414.81", "185.44"], ["Machinery and Equipment", "215.97", "196.29", "19.68"], ["Major Works", "1640.04", "673.89", "966.15"]];

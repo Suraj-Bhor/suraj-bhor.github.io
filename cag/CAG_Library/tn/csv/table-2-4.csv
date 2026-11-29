@@ -1,0 +1,8 @@
+﻿Name of the hospital,Shortfall as per sanctioned strength (In per cent),,
+,Doctors,Nurses,Paramedics
+"MCH, Erode",13,0,62
+"MCH, Karur",33,25,62
+"MCH, Thanjavur",29,4,44
+"MCH, Theni",42,4,55
+"MCH, Tiruvannamalai",43,9,54
+High (> 25 per cent) Moderate (10 to 25 per cent) Fair (<10 per cent),,,

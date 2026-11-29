@@ -1,0 +1,1 @@
+window.csvPreview["table-6-12.csv"]=[["Period", "Number\nof HDU\nbed-days", "Consumable charges\npreviously claimed\n(₹1,750 per day)", "Differential amount\nclaimed, as arrears (₹\n8,250 per day)"], ["27 July-15 August\n2020", "40", "70,000", "3,30,000"], ["16-31 August 2020", "243", "4,25,250", "20,04,750"], ["Total", "283", "4,95,250", "23,34,750"]];

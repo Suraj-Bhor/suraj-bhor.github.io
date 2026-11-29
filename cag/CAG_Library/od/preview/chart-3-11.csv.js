@@ -1,0 +1,1 @@
+window.csvPreview["chart-3-11.csv"]=[["Category", "Average patient load per counter per hour"], ["Bhadrak", "33"], ["Dhenkanal", "44"], ["Kandhamal", "46"], ["Nabarangpur", "24"], ["Nuapada", "18"], ["Puri", "55"], ["Sundargarh", "20"], ["PRM MCH", "34"], ["MKCG MCH", "43"]];

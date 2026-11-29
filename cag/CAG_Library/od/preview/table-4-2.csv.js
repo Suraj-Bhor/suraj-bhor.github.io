@@ -1,0 +1,1 @@
+window.csvPreview["table-4-2.csv"]=[["Healthcare\nfacility", "Number of Essential drugs to be available", "", "Minimum stocks to be\nmaintained"], ["", "2016-17 to 2019-20", "2020-21 to 2021-22", ""], ["DHHs", "263", "542", "One month’s stock"], ["CHCs", "172", "542", "Two months’ stock"], ["PHCs", "87", "295", "Three months’ stock"]];

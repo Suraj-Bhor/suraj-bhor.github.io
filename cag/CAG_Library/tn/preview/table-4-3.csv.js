@@ -1,0 +1,1 @@
+window.csvPreview["table-4-3.csv"]=[["Year", "Total number of Drugs in\nEssential Drug List", "Total number of Essential\nDrugs procured", "Percentage of\nprocurement"], ["2016-17", "305", "281", "92"], ["2017-18", "314", "307", "98"], ["2018-19", "314", "296", "94"], ["2019-20", "315", "305", "97"], ["2020-21", "326", "294", "90"]];

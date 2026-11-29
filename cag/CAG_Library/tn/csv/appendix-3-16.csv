@@ -1,0 +1,40 @@
+﻿"Sl
+No.",Care of routine & Emergency cases,Sampled Block PHC,,,,,,,,,
+,,"Chenni
+-malai","Chinna
+-dhara-
+puram","Kara-
+pattu","Moda-
+kurichi","Nadu-
+cauvery","Nammi
+-yam-
+pattu","Siva
+-giri","Thinga-
+lur","Val-
+lam","Vetta-
+valam"
+Surgery,,,,,,,,,,,
+1,"Includes dressings, incision and drainage, and surgery for
+Hernia, Hydrocele, Appendicitis, Haemorrhoids, Fistula, and
+stitching of injuries.",N,A,N,A,N,N,A,N,N,N
+2,"Handling of emergencies like Intestinal Obstruction,
+Haemorrhage, etc",N,N,N,N,N,N,N,N,N,N
+3,"Other management including nasal packing, tracheostomy,
+foreign body removal etc.",N,A,N,N,N,N,A19,N,N,N
+4,Fracture reduction and putting splints / plaster cast,A,"A
+[FA]20",N,N,N,N,N,N,N,N
+Medical,,,,,,,,,,,
+5,Dengue Haemorrhagic Fever,N,A [FA],A [FA],N,N,N,N,N,N,A
+6,Cerebral Malaria,N,N,N,N,N,N,N,N,N,N
+7,Dog & snake bite cases,A,A,A,A,A,A,A,A,A,A
+8,Poisonings,N,A,A,A [FA],A,A,A,A,N,A
+9,Congestive Heart Failure,N,A [FA],A [FA],N,N,N,N,N,N,N
+10,Left Ventricular Failure,N,N,N,N,N,N,N,N,N,N
+11,Pneumonias,N,A [FA],N,N,N,N,N,A,N,N
+12,Meningoencephalitis,N,N,N,N,N,N,N,N,N,N
+13,Acute respiratory conditions,N,A,A,A,A,A,A,A,N,A
+14,Status epilepticus,N,A [FA],A,A,N,N,A,A,N,A
+15,Burns,N,A [FA],A,A,N,A,A,A,N,A [FA]
+16,Shock,N,A [FA],A,A,N,N,A,A,N,A
+17,Acute dehydration,N,A,A,A,A,A,A,A,N,A
+18,National Health Programmes,N,A,A,A,A,A,A,A,N,A

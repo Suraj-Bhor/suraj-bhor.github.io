@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-7-4.csv"]=[["Year", "Budget Provision (₹ in lakh)", "Expenditure incurred (₹ in lakh)"], ["2016-17", "131", "71.64"], ["2017-18", "178", "23.70"], ["2018-19", "16.94", "65.02"], ["2019-20", "0", "46.37"], ["2020-21", "48.20", "12.54"]];

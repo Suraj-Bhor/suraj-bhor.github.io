@@ -1,0 +1,1 @@
+window.csvPreview["table-2-4.csv"]=[["District", "CHCs with Dentists, but no\nequipment", "CHCs with equipment, but no\nDentists"], ["Bhadrak", "5", "0"], ["Dhenkanal", "7", "0"], ["Nabarangpur", "0", "4"], ["Sundargarh", "11", "3"], ["Puri", "14", "0"], ["Total", "37", "7"]];

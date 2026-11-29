@@ -1,0 +1,1 @@
+window.csvPreview["table-7-1.csv"]=[["Name of the Post", "Requirement", "Available"], ["Psychiatrist", "30", "14"], ["Programme Officer", "3", "3"], ["Clinical Psychologist", "30", "18"], ["Psychiatric social worker", "30", "20"], ["Psychiatric Nurse", "30", "4"], ["Community Nurse", "30", "25"], ["Record keeper", "30", "20"]];

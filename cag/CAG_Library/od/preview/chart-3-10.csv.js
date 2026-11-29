@@ -1,0 +1,1 @@
+window.csvPreview["chart-3-10.csv"]=[["Year", "Calls Received (Figures in lakh)", "Call attended (Figures in lakh)", "Availed (Figures in lakh)"], ["2017-18", "7.20", "3.95", "3.47"], ["2018-19", "8.04", "5.34", "4.50"], ["2019-20", "8.89", "6.67", "5.55"], ["2020-21", "8.31", "7.02", "6.23"], ["2021-22", "7.04", "6.29", "5.70"]];

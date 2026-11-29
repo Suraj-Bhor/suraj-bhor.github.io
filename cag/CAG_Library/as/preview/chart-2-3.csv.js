@@ -1,0 +1,1 @@
+window.csvPreview["chart-2-3.csv"]=[["State", "Revenue Expenditure on Health (₹ in crore)", "Percentage of GSDP"], ["Assam", "4,442", "1.54"], ["Arunachal Pradesh", "935", "3.83"], ["Meghalaya", "702", "2.22"], ["Manipur", "668", "2.88"], ["Mizoram", "548", "3.09"], ["Nagaland", "614", "2.60"], ["Sikkim", "462", "2.08"], ["Tripura", "343", "0.74"]];

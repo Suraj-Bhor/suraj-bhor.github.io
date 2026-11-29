@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-2-4.csv"]=[["Category", "Sanctioned posts", "Working strength", "Vacant posts"], ["Doctors", "249", "173", "76"], ["Nurses", "85", "79", "6"], ["Paramedics", "166", "73", "93"], ["Others", "2849", "1081", "1763"]];

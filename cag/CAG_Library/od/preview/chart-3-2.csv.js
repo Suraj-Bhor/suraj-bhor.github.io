@@ -1,0 +1,1 @@
+window.csvPreview["chart-3-2.csv"]=[["Specialised OPD services", "Number of test-checked DHHs"], ["General Medicine", "7"], ["General Surgery", "7"], ["Obstetrics & Gynaecology", "7"], ["Paediatrics", "7"], ["Orthopedics", "7"], ["ENT", "7"], ["Eye", "7"], ["Dentistry", "7"], ["Psychiatry", "7"], ["Skin and VD", "4"]];

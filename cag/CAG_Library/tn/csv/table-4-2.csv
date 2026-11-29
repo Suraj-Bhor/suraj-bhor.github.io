@@ -1,0 +1,16 @@
+﻿"Sampled Secondary care
+Hospitals",,Percentage of availability of Equipment,,,,
+Type,"Number
+of HCFs
+sampled","Below 25
+per cent","26 to 50
+per cent","51 to 75
+per cent","Above 75
+per cent","More
+than 100
+per cent"
+District Hospitals,5,-,1,-,3,1
+Taluk Hospitals,6,1,2,2,1,-
+"Non-Taluk
+Hospitals",370,1,2,-,-,-
+Total,14,2,5,2,4,1

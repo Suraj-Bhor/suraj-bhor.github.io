@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-5-6.csv"]=[["Category", "Number of ISMH medical centres", "per cent"], ["Siddha", "1,081", "70"], ["Ayurveda", "104", "7"], ["Unani", "67", "4"], ["Yoga & Naturopathy", "179", "12"], ["Homoeopathy", "110", "7"]];

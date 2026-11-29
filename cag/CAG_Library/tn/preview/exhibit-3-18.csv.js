@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-3-18.csv"]=[["Category", "NFHS 4", "NFHS 5"], ["Births delivered by Caesarean section (%)", "34.10", "44.90"], ["Caesarean births in a Public HCFs (%)", "26.30", "36.00"], ["Caesarean births in a Private HCFs (%)", "51.30", "63.80"]];

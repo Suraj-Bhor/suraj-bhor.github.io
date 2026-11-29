@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-5-1.csv"]=[["Category", "Number of HCFs", "Bed strength"], ["Primary Health Centres (PHC), Urban PHCs and Community Health Centres", "2,282", "21,061"], ["District/Taluk/Non-Taluk Hospitals", "290", "32,235"], ["Medical College Hospitals", "65", "41,998"]];

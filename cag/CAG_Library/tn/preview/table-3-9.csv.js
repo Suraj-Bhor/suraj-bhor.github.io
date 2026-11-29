@@ -1,0 +1,1 @@
+window.csvPreview["table-3-9.csv"]=[["Details", "5 LPM", "10 LPM", "Total"], ["Allocated by MoHFW to State", "932", "3,757", "4,689"], ["Allocated by State to Districts", "932", "3,757", "4,689"], ["Installed in Health facilities", "932", "3,610", "4,542"], ["Functional Oxygen Concentrators", "931", "3,609", "4,540"], ["Faulty Oxygen Concentrators", "1", "1", "2"]];

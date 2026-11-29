@@ -1,0 +1,10 @@
+﻿Name of DH,Availability for ICU,,"Name of nearest
+tertiary facility","Distance between DH and
+tertiary facility (in km)"
+,Equipment,HR,,
+DH Nagaon,Yes,No,"GMCH, Guwahati",122
+DH Kokrajhar,No,No,"FAAMCH, Barpeta",109
+DH Sonapur,No,No,"GMCH, Guwahati",34
+DH Tinsukia,No,No,"AMCH, Dibrugarh",50
+DH Hailakandi,No,No,"SMCH, Silchar",45
+DH Diphu,No,No,"JMCH, Jorhat",159

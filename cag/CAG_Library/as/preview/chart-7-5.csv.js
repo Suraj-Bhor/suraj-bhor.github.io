@@ -1,0 +1,1 @@
+window.csvPreview["chart-7-5.csv"]=[["Distribution of medicines supplied by the hospitals", "Percentage"], ["Almost never", "7%"], ["Always", "7%"], ["few times", "44%"], ["most times", "42%"]];

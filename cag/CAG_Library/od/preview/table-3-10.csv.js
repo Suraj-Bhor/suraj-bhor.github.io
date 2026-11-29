@@ -1,0 +1,1 @@
+window.csvPreview["table-3-10.csv"]=[["Indicators", "Goals set in the Odisha\nState Strategy for 2020", "State average", "National average"], ["Maternal Mortality Ratio", "117", "136", "103"], ["Infant Mortality Rate", "30", "36.3", "35.2"], ["Neo-natal Mortality Rate", "23", "27", "24.9"]];

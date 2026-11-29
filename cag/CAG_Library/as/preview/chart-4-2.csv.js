@@ -1,0 +1,1 @@
+window.csvPreview["chart-4-2.csv"]=[["Hospital", "Patient load per hour per counter"], ["Nagaon DH", "62"], ["Kokrajhar DH", "23"], ["Tinsukia DH", "40"], ["Sonapur DH", "21"], ["Hailakandi DH", "27"], ["Diphu DH", "12"], ["JMCH", "75"]];

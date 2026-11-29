@@ -1,0 +1,24 @@
+﻿Hospital,"Bed
+category",Number of beds,,,,,"Excess
+payment139
+(in ₹)"
+,,Existing,"Reduced
+by","For which
+claims to
+be made","For which
+claims
+made","Excess
+claimed",
+"Hi-Tech
+Hospital",General,110,87,23,87,64,"28,80,000"
+,"Neonatal
+ICU (NICU)",6,5,1,5,4,"2,70,000"
+,Dialysis,10,9,1,9,8,"6,00,000"
+,Maternity,50,50,0,50,50,"22,50,000"
+,Total,,,,,,"60,00,022"
+"Sanjeevani
+Hospital",General,43,38,5,38,33,"14,85,000"
+,HDU,33,25,8,25,17,"8,92,500"
+,ICU,24,13,11,13,2,"1,50,000"
+,Total,,,,,,"25,27,500"
+Grand Total,,,,,,,"85,27,522"

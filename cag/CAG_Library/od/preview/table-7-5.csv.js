@@ -1,0 +1,1 @@
+window.csvPreview["table-7-5.csv"]=[["Name of the post", "Sanctioned\nstrength", "Availability", "Percentage\nshortage"], ["District TB\nOfficer", "31", "26", "16"], ["TB specialist", "27", "20", "26"], ["TB Lab\nSupervisor", "109", "84", "23"], ["Treatment\nSupervisor", "322", "301", "7"], ["TB Health Visitor", "64", "60", "6"]];

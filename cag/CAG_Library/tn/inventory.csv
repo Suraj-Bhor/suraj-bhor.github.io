@@ -1,0 +1,173 @@
+﻿Source item,Caption,Section,PDF pages,CSV files,Verification / limitation
+Exhibit 1.1,Schematic diagram of Public Health System in the State,Main report,22,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 1.2,Organisational Chart of Public Health System in Tamil Nadu,Main report,22,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 1.3,Health Indicators in the State,Main report,"23, 24",exhibit-1-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 1.1,Health Indicators of Tamil Nadu as per NFHS-5,Main report,"24, 25",table-1-1.csv,Cell text checked against two PDF text readers.
+Exhibit 1.4,Sampled districts,Main report,27,,Source only · Sampled locations map; no plotted numeric series.
+Exhibit 1.5,Salient features of Health and Wellness Clinics and PMJAY,Main report,28,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Table 2.1,Manpower position across different Directorates under HFW Department,Main report,33,table-2-1.csv,Cell text checked against two PDF text readers.
+Exhibit 2.1,Overall manpower position (as of March 2022),Main report,34,exhibit-2-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 2.2,Sanctioned strength versus persons-in-position,Main report,34,exhibit-2-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 2.2,Vacancy position during 2017-22 (in percentage of sanctioned strength),Main report,35,table-2-2.csv,Cell text checked against two PDF text readers.
+Table 2.3,Availability of nurses in ICU at the sampled DHQHs,Main report,36,table-2-3.csv,Cell text checked against two PDF text readers.
+Table 2.4,Shortfall of manpower against sanctioned strength in sampled MCHs,Main report,37,table-2-4.csv,Cell text checked against two PDF text readers.
+Table 2.5,Vacancy position of major paramedical staff posts,Main report,38,table-2-5.csv,Cell text checked against two PDF text readers.
+Exhibit 2.3,Recruitments by MRB during 2016-22,Main report,39,exhibit-2-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 2.4,Manpower position under Directorate of Family Welfare,Main report,39,exhibit-2-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 2.6,Shortage of Manpower in certain specific posts under the Directorate of Family Welfare,Main report,40,table-2-6.csv,Cell text checked against two PDF text readers.
+Table 2.7,Staff details⁸ of Directorate of Indian Medicine and Homoeopathy as of March 2023,Main report,41,table-2-7.csv,Cell text checked against two PDF text readers.
+Exhibit 3.1,Number of Outpatients in hospitals/PHC in the State,Main report,46,exhibit-3-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.2,Outpatients in sampled HCFs,Main report,46,exhibit-3-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.3,Average OPD cases per doctor per annum in the sampled Secondary care Hospitals during 2016-22,Main report,49,exhibit-3-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.4,"Average OPD cases per doctor per annum in the sampled Block PHCs, Upgraded PHCs and PHCs during 2016-22",Main report,49,exhibit-3-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.5,Average OPD cases per doctor per annum in the sampled Urban PHCs during 2016-22,Main report,50,exhibit-3-5.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.6,Average daily patient load per registration counter in various types of sampled HCFs during 2021-22,Main report,51,exhibit-3-6.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.1,Non-availability of adequate signage in the sampled HCFs,Main report,52,table-3-1.csv,Cell text checked against two PDF text readers.
+Table 3.2,Non-availability of certain basic amenities in the OPD of sampled HCFs,Main report,52,table-3-2.csv,Cell text checked against two PDF text readers.
+Exhibit 3.7,"Unclean toilet at Urban PHC, Vettavalam",Main report,53,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 3.9,Number of Inpatients in Government HCFs,Main report,53,exhibit-3-9.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.8,"OP counter functioning under asbestos sheet at Urban PHC, Modakuruchi",Main report,53,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Table 3.3,Authorised bed strength and number of beds available in sampled MCHs,Main report,54,table-3-3.csv,Cell text checked against two PDF text readers.
+Table 3.4,ICU beds available in sampled District Headquarters hospitals,Main report,54,table-3-4.csv,Cell text checked against two PDF text readers.
+Exhibit 3.10,"ICU in non-Taluk hospital, Chinnamanur functioning at a Veranda",Main report,55,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Table 3.5,Shortage of operation theatres,Main report,55,table-3-5.csv,Cell text checked against two PDF text readers.
+Exhibit 3.11,"ICU in Taluk hospital, Manmangalam functioning at General Ward",Main report,55,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 3.12,Number of patients treated at the TAEI centres during the period 2017-21,Main report,59,,Source only · Several year/series combinations lack a printed value.
+Exhibit 3.13,Emergency call response centre,Main report,59,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 3.14,Details of Ambulance fleet strength in the State,Main report,60,exhibit-3-14.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.15,Call assignment time in emergency calls,Main report,61,exhibit-3-15.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.16,Response time in emergency calls,Main report,62,exhibit-3-16.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.6,Illustrative cases of erroneous data capture,Main report,63,table-3-6.csv,Cell text checked against two PDF text readers.
+Exhibit 3.17,Availability of Blood Banks/Blood Storage Centres in the DHQHs as of March 2022,Main report,64,exhibit-3-17.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.7,Utilisation of funds under COVID-19,Main report,65,table-3-7.csv,Cell text checked against two PDF text readers.
+Table 3.8,Funds released to TNMSC and utilised for COVID-19,Main report,65,table-3-8.csv,Cell text checked against two PDF text readers.
+Unnumbered table · COVID-19,Number of COVID-19 Test Centres,Main report,65,unnumbered-table-covid-19.csv,Cell text checked against two PDF text readers.
+Table 3.9,Details of Oxygen Concentrators allotted by GoI for management of COVID-19,Main report,66,table-3-9.csv,Cell text checked against two PDF text readers.
+Table 3.10,"Availability of Ventilators, Oxygen concentrators and Covid drugs",Main report,66,table-3-10.csv,Cell text checked against two PDF text readers.
+Table 3.11,Procurement of N-95 masks in April 2020,Main report,67,table-3-11.csv,Cell text checked against two PDF text readers.
+Table 3.12,Maternal indicators of the State as per NFHS surveys,Main report,68,table-3-12.csv,Cell text checked against two PDF text readers.
+Exhibit 3.18,Percentage of Births delivered by caesarean section in the State,Main report,69,exhibit-3-18.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.19,Percentage of LSCS deliveries in sampled HCFs during 2016-22,Main report,69,exhibit-3-19.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 3.20,Percentage of Child vaccinations as per NFHS 4 and 5,Main report,70,exhibit-3-20.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.13,Percentage of achievement of birth doses given to newborn during 2020-21,Main report,71,table-3-13.csv,Cell text checked against two PDF text readers.
+Table 3.14,Total number of Women discharged within 48 hours after delivery during 2016-21,Main report,71,table-3-14.csv,Cell text checked against two PDF text readers.
+Exhibit 3.21,Percentage of women discharged within 48 hours after delivery during 2016-22,Main report,72,exhibit-3-21.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.15,"Maternity care outcomes: Average rate of referral, LAMA and absconding cases in the sampled HCFs, during the period 2016-22",Main report,73,table-3-15.csv,Cell text checked against two PDF text readers.
+Table 3.16,Availability of diagnostic services in sampled DHQHs,Main report,73,table-3-16.csv,Cell text checked against two PDF text readers.
+Table 3.17,Availability of diagnostic services in sampled TKHs/NTKHs,Main report,74,table-3-17.csv,Cell text checked against two PDF text readers.
+Table 3.18,Availability of diagnostic services in sampled PHCs,Main report,74,table-3-18.csv,Cell text checked against two PDF text readers.
+Exhibit 3.22,Details of Imaging services done in all DHQHs during 2021-22,Main report,75,,Source only · Values and series labels overlap in the imaging-services chart.
+Table 4.1,Percentage of availability of drugs and consumables in sampled Secondary Care Hospitals,Main report,81,table-4-1.csv,Cell text checked against two PDF text readers.
+Table 4.2,Percentage of availability of Equipment in sampled Secondary care Hospitals,Main report,83,table-4-2.csv,Cell text checked against two PDF text readers.
+Table 4.3,Year-wise essential drugs procured by TNMSC,Main report,84,table-4-3.csv,Cell text checked against two PDF text readers.
+Exhibit 4.1,Process flow for procurement and distribution of Essential Drugs,Main report,84,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Table 4.4,Quantity and value of drugs which failed in quality testing but not black listed,Main report,89,table-4-4.csv,Cell text checked against two PDF text readers.
+Table 4.5,Major items of equipment kept idle in sampled hospitals,Main report,91,table-4-5.csv,Cell text checked against two PDF text readers.
+Table 4.6,X-ray machines kept idle in sampled hospitals,Main report,92,table-4-6.csv,Cell text checked against two PDF text readers.
+Exhibit 5.1,Number of Government HCFs in the State,Main report,97,exhibit-5-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 5.2,Geographical distribution of Rural PHCs,Main report,98,,Source only · Some district labels and figures overlap.
+Exhibit 5.3,Geographical distribution of Secondary care Hospitals,Main report,98,,Source only · Some district labels and figures overlap.
+Exhibit 5.4,"Requirement and availability of Health Sub Centres, PHCs and Urban PHCs",Main report,99,exhibit-5-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 5.5,GMCs - Existing and newly added,Main report,100,exhibit-5-5.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 5.6,Number of ISMH medical centres in the state,Main report,100,exhibit-5-6.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 5.1,Details of ISM colleges in the State,Main report,101,table-5-1.csv,Cell text checked against two PDF text readers.
+Table 5.2,Deficiencies in sampled hospital/PHC buildings,Main report,102,table-5-2.csv,Cell text checked against two PDF text readers.
+Exhibit 5.7,"Water seepage at non-Taluk hospital, Thanipadi",Main report,103,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 5.8,"Damaged Roof at UPHC, Chennimalai",Main report,103,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Table 5.3,Deficiencies noticed in functioning of lifts in sampled hospitals,Main report,104,table-5-3.csv,Cell text checked against two PDF text readers.
+Table 5.4,Appearance and up-keep in sampled Health institutions,Main report,105,table-5-4.csv,Cell text checked against two PDF text readers.
+Table 5.5,Availability and maintenance of residential accommodation in sampled Districts,Main report,105,table-5-5.csv,Cell text checked against two PDF text readers.
+Table 5.6,Sampled HCFs having deficient beds,Main report,106,table-5-6.csv,Cell text checked against two PDF text readers.
+Exhibit 5.9,District-wise availability of beds with population,Main report,107,,Source only · Scatter plot lacks exact printed coordinate pairs.
+Exhibit 5.10,Number of HWCs created and operational during 2018-22,Main report,108,exhibit-5-10.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 5.7,Creation of HWCs in sampled districts during 2018-22,Main report,108,table-5-7.csv,Cell text checked against two PDF text readers.
+Table 5.8,Details of Works carried out during 2016-22,Main report,108,table-5-8.csv,Cell text checked against two PDF text readers.
+Table 6.1,Budget allocation and expenditure on health sector (Central and State Government),Main report,114,table-6-1.csv,Cell text checked against two PDF text readers.
+Exhibit 6.1,Expenditure on Health sector against funds allotted by GoI and GoTN,Main report,114,exhibit-6-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 6.2,Savings against total Budget provision in percentage (Central and State Government),Main report,115,exhibit-6-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 6.2,Allotment and expenditure of the State,Main report,115,table-6-2.csv,Cell text checked against two PDF text readers.
+Exhibit 6.3,Expenditure on health during 2016-22,Main report,116,exhibit-6-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 6.4,"Cumulative allotment and expenditure of funds for primary, secondary and tertiary care during 2016-22",Main report,116,exhibit-6-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 6.5,Revenue vis-a-vis Capital Expenditure (₹ in crore),Main report,117,exhibit-6-5.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 6.3,Budget allocation and Expenditure on important components under NHM,Main report,118,table-6-3.csv,All text cells exported. Nine sparkline images are paired with their source rows in the preview and ZIP.
+Table 6.4,Percentage of expenditure against budget allocation in sampled Districts,Main report,119,table-6-4.csv,Cell text checked against two PDF text readers.
+Exhibit 6.6,Funds released to and Expenditure incurred by TAMPCOL,Main report,120,exhibit-6-6.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 7.1,"Funds sanctioned, released and incurred under NHM",Main report,126,table-7-1.csv,Cell text checked against two PDF text readers.
+Table 7.2,Performance of NUHM’s outreach services in the State during 2016-22,Main report,126,table-7-2.csv,Cell text checked against two PDF text readers.
+Table 7.3,Performance of NUHM’s outreach services in the sampled Districts during the period 2016-22,Main report,127,table-7-3.csv,Cell text checked against two PDF text readers.
+Exhibit 7.1,Number of HCFs awarded Kayakalp in the State during 2016-22,Main report,128,exhibit-7-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 7.2,Number of HCFs awarded Kayakalp in the sampled Districts during 2016-22,Main report,128,exhibit-7-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 7.4,Details of NQAS certification,Main report,129,table-7-4.csv,Cell text checked against two PDF text readers.
+Table 7.5,Target and achievements of Family Welfare Programmes during 2016-22,Main report,130,table-7-5.csv,Cell text checked against two PDF text readers.
+Table 7.6,Number of TB patients notified during 2016-22,Main report,131,table-7-6.csv,Cell text checked against two PDF text readers.
+Exhibit 7.3,Budget provision and expenditure under NMHP in State of Tamil Nadu,Main report,132,exhibit-7-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 7.4,Budget provision and expenditure under NTCP,Main report,134,exhibit-7-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Exhibit 7.5,Funds recieved and expended by TNSBCS during 2016-22,Main report,135,exhibit-7-5.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 7.7,Summary of payment of JSY to mothers in the sampled HCFs,Main report,135,table-7-7.csv,Cell text checked against two PDF text readers.
+Table 7.8,Performance of sampled districts: Anaemia Mukt Bharat Scheme,Main report,137,table-7-8.csv,Cell text checked against two PDF text readers.
+Exhibit 7.6,Salient features of the integrated CMCHIS PMJAY,Main report,138,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Table 7.9,Financial outlay of CMCHIS-PMJAY for the periods 7H to 10H,Main report,139,table-7-9.csv,Cell text checked against two PDF text readers.
+Table 7.10,Amount to be refunded by UIIC to SHA and by SHA to GoI,Main report,141,table-7-10.csv,Cell text checked against two PDF text readers.
+Exhibit 8.1,Clinical Establishments awaiting registration,Main report,146,exhibit-8-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 8.1,Government Blood Banks functioning without valid licence,Main report,147,table-8-1.csv,Cell text checked against two PDF text readers.
+Exhibit 8.2,Accumulation of biomedical waste in PHC and improper disposal,Main report,150,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 8.3,Deficiencies in Common Treatment Facility,Main report,150,,"Source only · Photograph, diagram or descriptive exhibit without a numeric series."
+Exhibit 9.1,Number of indicators formulated/adopted for Targets to be achieved under SDG-3,Main report,153,exhibit-9-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 9.1,"Budget, Expenditure and Programmes/Schemes mapped for SDG-3",Main report,154,table-9-1.csv,Cell text checked against two PDF text readers.
+Table 9.2,SDG-3 targets and indicators monitoring,Main report,154,table-9-2.csv,Cell text checked against two PDF text readers.
+Table 9.3,Targets and achievements of some major indicators under SDG-3,Main report,154,table-9-3.csv,Cell text checked against two PDF text readers.
+Appendix 1.1,List of sampled Hospitals and Health Care Facilities,Appendix,158,appendix-1-1.csv,Cell text checked against two PDF text readers.
+Appendix 2.1,Details of vacancies in all Medical College Hospitals in the State as of March 2022,Appendix,"159, 160, 161",appendix-2-1-p159-part1.csv | appendix-2-1-p160-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 2.2,Details of sanctioned strength and persons-in-position of Specialist doctors in the District Headquarters hospitals as of March 2022,Appendix,162,appendix-2-2.csv,Cell text checked against two PDF text readers.
+Appendix 2.3,Sanctioned strength and persons-in-position in the sampled Block PHCs as of March 2022,Appendix,163,appendix-2-3.csv,Cell text checked against two PDF text readers.
+Appendix 2.4,Sanctioned Strength and persons-in-position in all the sampled PHCs as of March 2022,Appendix,164,appendix-2-4.csv,Cell text checked against two PDF text readers.
+Appendix 2.5,Shortage of Manpower as compared to IPHS norms and vacancy percentage in sampled Secondary Care HCFs as of March 2022,Appendix,165,appendix-2-5.csv,Cell text checked against two PDF text readers.
+Appendix 2.6,"District-wise distribution of Ambulances, EMTs and Pilots",Appendix,166,appendix-2-6.csv,Cell text checked against two PDF text readers.
+Appendix 2.7,District-wise details of ASHAs posted,Appendix,167,appendix-2-7.csv,Cell text checked against two PDF text readers.
+Appendix 3.1,Availability of OPD services in the sampled MCHs as of January 2024,Appendix,"168, 169",appendix-3-1.csv,Cell text checked against two PDF text readers.
+Appendix 3.2,Availability of Specialist OPD services in the sampled DHQHs as of January2 2024,Appendix,170,appendix-3-2.csv,Cell text checked against two PDF text readers.
+Appendix 3.3,Availability of Specialist OPD services in all non-sampled DHQHs during 2021-22,Appendix,171,appendix-3-3.csv,Cell text checked against two PDF text readers.
+Appendix 3.4,Availability of Specialist OPD services in all sampled Taluk and Non-Taluk Hospitals as of January 2024,Appendix,172,appendix-3-4.csv,Cell text checked against two PDF text readers.
+Appendix 3.5,Availability of Specialist OPD services in all sampled Block PHCs as of January 2024,Appendix,173,appendix-3-5.csv,Cell text checked against two PDF text readers.
+Appendix 3.6,Availability of Specialist OPD services in all sampled PHCs,Appendix,174,appendix-3-6.csv,Cell text checked against two PDF text readers.
+Appendix 3.7,Total OPD cases and average number of doctors posted in a year in sampled HCFs during 2016-22,Appendix,"175, 176",appendix-3-7.csv,Cell text checked against two PDF text readers.
+Appendix 3.8,Average daily patient load per Registration Counter during 2021-22,Appendix,"177, 178",appendix-3-8.csv,Cell text checked against two PDF text readers.
+Appendix 3.9,Availability of Wards and number of Beds in sampled DHQHs,Appendix,179,appendix-3-9.csv,Cell text checked against two PDF text readers.
+Appendix 3.10,Availability of Wards and number of Beds in sampled TKHs and NTKHs,Appendix,180,appendix-3-10.csv,Cell text checked against two PDF text readers.
+Appendix 3.11,"Availability of Beds, Labour services and Operation Theatres in sampled PHCs",Appendix,181,appendix-3-11.csv,Cell text checked against two PDF text readers.
+Appendix 3.12,Availability of Isolation Wards and number of beds in sampled Secondary Care Hospitals,Appendix,182,appendix-3-12.csv,Cell text checked against two PDF text readers.
+Appendix 3.13,Average number of surgeries per surgeon in the sampled Secondary care Hospitals,Appendix,"183, 184, 185, 186",appendix-3-13-p183-part1.csv | appendix-3-13-p184-part2.csv | appendix-3-13-p186-part3.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 3.14,Outcome indicators of IP services in sampled Secondary and Tertiary care Hospitals,Appendix,187,appendix-3-14.csv,Cell text checked against two PDF text readers.
+Appendix 3.15,Availability of Accident and Emergency services in sampled Secondary Care Hospitals,Appendix,"188, 189",appendix-3-15.csv,Cell text checked against two PDF text readers.
+Appendix 3.16,Care of Routine and Emergency cases in Surgery and Medicine in sampled Block PHCs,Appendix,"190, 191",appendix-3-16.csv,Cell text checked against two PDF text readers.
+Appendix 3.17,"Availability of Ventilators, Oxygen Concentrators and Drugs in sampled HCFs",Appendix,192,appendix-3-17.csv,Cell text checked against two PDF text readers.
+Appendix 3.18,Still Birth Rates21 and Conduct of Death reviews in sampled HCFs during the period 2016-22,Appendix,193,appendix-3-18.csv,Cell text checked against two PDF text readers.
+Appendix 3.19,Availability of mandatory pathological services in all DHQHs,Appendix,194,appendix-3-19.csv,Cell text checked against two PDF text readers.
+Appendix 3.20,Shortfall in pathology services in sampled hospitals / PHC District Headquarters Hospitals (5 hospitals),Appendix,195,appendix-3-20.csv,Cell text checked against two PDF text readers.
+Appendix 3.21,"Availability of Patient Safety amenities in sampled DHQHs, TKHs and NTKHs",Appendix,196,appendix-3-21.csv,Cell text checked against two PDF text readers.
+Appendix 4.1,"Availability of Drugs, Lab reagents, Consumables and disposables in sampled DHQHs as of January 2024",Appendix,197,appendix-4-1.csv,Cell text checked against two PDF text readers.
+Appendix 4.2,"Availability of Drugs, other consumables and disposables in sampled TKHs / NTKHs",Appendix,"198, 199",appendix-4-2-p198-part1.csv | appendix-4-2-p199-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 4.3,Availability of Equipment in the sampled DHQHs as of January 2024,Appendix,200,appendix-4-3.csv,Cell text checked against two PDF text readers.
+Appendix 4.4,Availability of Equipment in the sampled TKHs and NTKHs as of January 2024,Appendix,"201, 202",appendix-4-4-p201-part1.csv | appendix-4-4-p202-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 4.5,Non-blacklisting of Suppliers,Appendix,203,appendix-4-5.csv,Cell text checked against two PDF text readers.
+Appendix 4.6,Non-functioning of equipment in OT in sampled hospitals,Appendix,204,appendix-4-6.csv,Cell text checked against two PDF text readers.
+Appendix 4.7,Test-checked hospitals not obtained licences from AERB,Appendix,205,appendix-4-7.csv,Cell text checked against two PDF text readers.
+Appendix 4.8,(a) Non-functioning of ECG machines in sampled hospitals/PHCs,Appendix,206,appendix-4-8-p206-part1.csv | appendix-4-8-p206-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 5.1,District-wise requirement and availability of PHCs as per prescribed IPHS norms,Appendix,207,appendix-5-1.csv,Cell text checked against two PDF text readers.
+Appendix 5.2,"Details of ISMH Centres run out of State Budget funds, NHM Scheme and AYUSH Scheme",Appendix,208,appendix-5-2.csv,Cell text checked against two PDF text readers.
+Appendix 5.3,Details of Government ISM Colleges and bed strength of its attached Hospitals as of March 2023,Appendix,209,appendix-5-3.csv,Cell text checked against two PDF text readers.
+Appendix 5.4,Authorised Bed strength and Beds available in sampled HCFs (as on January 2024),Appendix,"210, 211",appendix-5-4.csv,Cell text checked against two PDF text readers.
+Appendix 5.5,Availability of beds in all DHQHs during 2016-22,Appendix,212,appendix-5-5.csv,Cell text checked against two PDF text readers.
+Appendix 6.1,Budget allocation for health and expenditure in the sampled Districts during 2016-22 (₹ in crore),Appendix,213,appendix-6-1.csv,Cell text checked against two PDF text readers.
+Appendix 7.1,Activities carried out under National Health Mission,Appendix,214,appendix-7-1.csv,Cell text checked against two PDF text readers.
+Appendix 7.2,Availability of Psychiatric specialty services and annual average patient strength in the Psychiatric OPD,Appendix,215,appendix-7-2.csv,Cell text checked against two PDF text readers.
+Appendix 7.3,Availability of NMHP services in sampled Block PHCs and other PHCs,Appendix,216,appendix-7-3.csv,Cell text checked against two PDF text readers.
+Appendix 7.4,Detail of mothers paid JSY in sampled HCFs during the period 2016-22,Appendix,"217, 218, 219",appendix-7-4-p217-part1.csv | appendix-7-4-p218-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 8.1,Sampled Hospitals - Pending Registration,Appendix,220,appendix-8-1.csv,Cell text checked against two PDF text readers.
+Appendix 8.2,List of Government Blood Storage Centres functioning without valid licence,Appendix,"221, 222, 223",appendix-8-2.csv,Cell text checked against two PDF text readers.
+Appendix 8.3,Shortfalls in achievement of targets for inspection and lifting of samples,Appendix,224,appendix-8-3-p224-part1.csv | appendix-8-3-p224-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 8.4,List of sampled HCFs which did not submit the Annual Report to TNPCB during 2016-22,Appendix,225,appendix-8-4.csv,Cell text checked against two PDF text readers.
+Appendix 8.5,Deficiencies in disposal of BMW noticed in three sampled districts,Appendix,226,appendix-8-5.csv,Cell text checked against two PDF text readers.
+Appendix 9.1,List of 13 Targets under SDG-3,Appendix,227,appendix-9-1.csv,Cell text checked against two PDF text readers.
+Appendix 9.2,List of 41 indicators identified at national level to measure and monitor the progress of these 13 targets under SDG-3,Appendix,"228, 229",appendix-9-2.csv,Cell text checked against two PDF text readers.
+Appendix 9.3,Status in the Key indicators of the SDG,Appendix,230,appendix-9-3.csv,Cell text checked against two PDF text readers.

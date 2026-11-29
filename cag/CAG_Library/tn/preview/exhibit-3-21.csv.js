@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-3-21.csv"]=[["Category", "Percentage of women discharged within 48 hours after delivery"], ["MCHs", "13"], ["DHQHs", "26"], ["TKHs", "4"], ["NTKHs", "9"], ["BPHCs", "7"], ["Upgraded PHCs", "2"], ["PHCs", "4"], ["Urban PHCs", "17"]];
