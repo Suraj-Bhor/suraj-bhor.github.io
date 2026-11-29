@@ -1,0 +1,1 @@
+window.csvPreview["table-5-7.csv"]=[["Name of the District", "Target", "Fully operational", "Whether MOs posted (UHWC)"], ["Erode", "213", "213", "18"], ["Karur", "141", "141", "4"], ["Perambalur", "95", "95", "1"], ["Thanjavur", "208", "208", "10"], ["Theni", "135", "135", "4"], ["Tiruvannamalai", "297", "297", "4"], ["Total", "1,089", "1,089", "41"]];

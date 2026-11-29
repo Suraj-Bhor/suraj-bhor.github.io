@@ -1,0 +1,1 @@
+window.csvPreview["appendix-v-p108-part2.csv"]=[["Name of the\nDH", "Wash room\nfacilities", "Drinking\nwater facilities", "Adequate\nseating\narrangements"], ["Nagaon", "No", "No", "No"], ["Kokrajhar", "No", "No", "Yes"], ["Sonapur", "Yes", "Yes", "Yes"], ["Tinsukia", "No", "No", "Yes"], ["Hailakandi", "No", "No", "No"], ["Diphu", "Yes", "Yes", "Yes"]];

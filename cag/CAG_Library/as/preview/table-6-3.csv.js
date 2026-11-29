@@ -1,0 +1,1 @@
+window.csvPreview["table-6-3.csv"]=[["Sl.\nNo.", "Year", "District\nHospital/Medical\nCollege", "No. of cases of\nmaternal death\nreviewed", "No. of maternal deaths in which\nMDR recorded lack of ANC as one\nof the reasons for maternal death"], ["1", "2014-15 to\n2018-19", "Nagaon", "114", "111"], ["2", "", "Tinsukia", "34", "17"], ["3", "", "JMCH", "96", "59"]];

@@ -1,0 +1,110 @@
+﻿DHHs,"Name of the
+Department",Number of OPD patients,,,,,
+,,2016-17,2017-18,2018-19,2019-20,2020-21,2021-22
+Kandhamal,ENT,NA,2440,544,645,658,1177
+,General Medicine,NA,3688,4574,6276,6480,6456
+,Pediatrics,NA,11844,8839,27555,11496,18690
+,General Surgery,NA,2356,2784,1897,1860,1572
+,Ophthalmology,NA,11891,12409,36436,24475,24642
+,Dental,NA,1337,1036,1334,2640,2040
+,"Obstetric &
+Gynaecology",NA,13764,14789,14236,11616,16572
+,Psychiatry,NA,1437,1544,1860,1237,1282
+,Orthopedics,NA,1156,1320,1252,1320,2196
+,"Dermatology &
+venereology",NA,0,0,4032,1140,3084
+,"Other if any maybe
+mentioned (General
+OPD, Emergency)",NA,129384,180571,206462,99248,125542
+,Total,,"1,79,297","2,28,410","3,01,985","1,62,170","2,03,253"
+Nuapada,ENT,1721,1703,2052,2293,2209,2197
+,General Medicine,3215,3331,4676,6506,4945,5461
+,Pediatrics,6053,4290,5572,8063,7410,8101
+,General Surgery,2198,3273,5321,6211,1041,656
+,Ophthalmology,3713,4200,6283,7931,5727,5547
+,Dental,1524,2263,1921,2623,1776,2294
+,"Obstetrics &
+Gynaecology",5197,5421,6013,6600,5735,5616
+,Psychiatry,0,0,0,0,0,0
+,Orthopedics,0,0,0,0,2753,3181
+,"Dermatology &
+venereology",0,0,0,0,0,0
+,"Other if any maybe
+mentioned (General
+OPD, Emergency)",46791,62397,85685,96355,54759,44209
+,Total,"70,412","86,878","1,17,523","1,36,582","86,355","77,262"
+Bhadrak,ENT,1467,3752,808,1117,706,5210
+,General Medicine,175556,136290,151973,224127,115254,129260
+,Pediatrics,24976,26021,34121,35991,17117,18222
+,General Surgery,9272,10164,38550,31891,10463,14837
+,Ophthalmology,45446,42598,44291,51886,37426,39174
+,Dental,8141,13758,10456,10454,6030,8101
+,"Obstetrics &
+Gynaecology",10661,11594,14931,12878,6647,7552
+,Psychiatry,0,0,359,323,618,1202
+,Orthopedics,10016,9470,11090,5959,6251,10595
+,"Dermatology &
+venereology",29404,28643,30934,22678,4761,15758
+,"Other if any maybe
+mentioned",0,0,0,0,0,0
+,Total,"3,14,939","2,82,290","3,37,513","3,97,304","2,05,273","2,49,911"
+Puri,ENT,602,1202,2136,2865,3127,2873
+,General Medicine,98118,154802,219399,292389,191022,171578
+,Pediatrics,11964,16850,22322,53571,42021,38066
+,General Surgery,6523,8542,8768,8974,45004,41561
+,Ophthalmology,28875,30255,29959,36968,25844,18675
+,Dental,15986,16120,16754,36968,12401,11203
+,"Obstetrics &
+Gynaecology",9918,12215,12521,11907,12655,11662
+,Psychiatry,402,705,593,827,185,713
+,Orthopedics,4253,6120,9880,12390,14111,11457
+,"Dermatology &
+venereology",3678,4325,4320,4998,5741,5324
+,"Other if any maybe
+mentioned",71396,92875,123956,177794,138071,162380
+,Total,"2,51,715","3,44,011","4,50,608","6,39,651","4,90,182","4,75,492"
+Dhenkanal,ENT,NA,NA,2864,3197,1369,2046
+,General Medicine,NA,NA,NA,2763,2056,2726
+,Pediatrics,NA,NA,5015,15743,7408,11796
+,General Surgery,NA,NA,826,875,1863,2946
+,Ophthalmology,14204,15181,14262,12595,6747,8335
+,Dental,NA,NA,6717,5882,4408,4619
+,"Obstetrics &
+Gynaecology",7473,5573,4554,4119,4571,4320
+,Psychiatry,2459,3078,2931,3230,3315,4318
+,Orthopedics,5095,4015,5883,4795,4959,7171
+,"Dermatology &
+venereology",NA,NA,NA,NA,NA,NA
+,"Other if any maybe
+mentioned",NA,NA,NA,NA,NA,NA
+,Total,"29,231","27,847","43,052","53,199","36,696","48,277"
+Nabarangpur,ENT,0,0,18,22,22,0
+,General Medicine,15569,18697,22650,24698,30650,9560
+,Pediatrics,15098,16259,18236,20256,22560,2650
+,General Surgery,2620,2856,598,896,920,12
+,Ophthalmology,18,20,20,130,152,0
+,Dental,3560,3859,3999,4200,3966,156
+,"Obstetrics &
+Gynaecology",7348,7748,9015,10091,11830,7517
+,Psychiatry,0,0,0,0,0,0
+,Orthopedics,265,290,302,420,452,56
+,"Dermatology &
+venereology",0,0,0,0,0,12
+,"Other if any maybe
+mentioned",26478,35236,54827,82355,8782,2261
+,Total,"70,956","84,965","1,09,665","1,43,068","79,334","22,224"
+Sundargarh,ENT,1719,3561,3607,3424,3374,4141
+,General Medicine,161265,171920,189777,172422,143322,143289
+,Pediatrics,38769,41384,5005,56820,42150,44910
+,General Surgery,0,0,0,0,0,0
+,Ophthalmology,5035,11106,15471,16155,12055,14982
+,Dental,2398,5555,5860,4986,5333,7544
+,"Obstetrics &
+Gynaecology",3104,3415,3639,5313,7985,8500
+,Psychiatry,0,0,0,0,0,0
+,Orthopedics,0,0,0,0,0,0
+,"Dermatology &
+venereology",3521,9052,12394,11826,9434,9435
+,"Other if any maybe
+mentioned",33547,67927,32239,41570,69342,86324
+,Total,"2,49,358","3,13,920","2,67,992","3,12,516","2,92,995","3,19,125"

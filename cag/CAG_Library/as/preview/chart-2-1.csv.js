@@ -1,0 +1,1 @@
+window.csvPreview["chart-2-1.csv"]=[["Component", "₹ in crore", "Share"], ["Salaries", "7,589.78", "47%"], ["GIA", "7,392.42", "45%"], ["Materials and Supplies", "414.83", "3%"], ["Others", "862.58", "5%"]];

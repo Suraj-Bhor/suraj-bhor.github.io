@@ -1,0 +1,158 @@
+﻿Source item,Caption,Section,PDF pages,CSV files,Verification / limitation
+Table 1.1,"Health Indicators of Odisha, compared to India",Main report,23,table-1-1.csv,Cell text checked against two PDF text readers.
+Table 1.2,Three tier system of healthcare services in the State,Main report,24,table-1-2.csv,Cell text checked against two PDF text readers.
+Table 1.3,Healthcare Facilities in the State,Main report,24,table-1-3.csv,Cell text checked against two PDF text readers.
+Map 1.1,Districts having MCHs and AIIMS,Main report,25,,Source only · Location symbols include overlapping facility markers.
+Table 1.4,"Details of months and years, sampled for audit check",Main report,27,table-1-4.csv,Cell text checked against two PDF text readers.
+Chart 2.1,Sanctioned strength and persons-in-position,Main report,31,chart-2-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Map 2.1,Shortage of specialist across the State (in per cent),Main report,32,,Source only · District labels and numbers are indistinct in the source raster.
+Chart 2.2,Sanctioned strength and persons-in-position of doctors in healthcare facilities of the State,Main report,33,chart-2-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 2.3,Vacancy of specialists in the State (Percentage),Main report,34,,Source only · Values are shown by bar length without exact labels.
+Chart 2.4,Availability of specialists in CHCs,Main report,34,chart-2-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 2.1,Sanctioned strength and persons-in-position in hospitals,Main report,35,table-2-1.csv,Cell text checked against two PDF text readers.
+Table 2.2,"Requirement and availability of manpower, in the test-checked DHHs (as of March 2022)",Main report,"35, 36",table-2-2.csv,Cell text checked against two PDF text readers.
+Chart 2.5,Vacancies of specialists in the test-checked DHHs,Main report,36,chart-2-5.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 2.3,Asymmetric deployment of specialists in the test-checked DHHs,Main report,37,table-2-3.csv,Cell text checked against two PDF text readers.
+Chart 2.6,Non-availability of Specialists in the 14 test-checked CHCs,Main report,38,chart-2-6.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 2.4,Position of dental surgeons and dental equipment with CHCs,Main report,39,table-2-4.csv,Cell text checked against two PDF text readers.
+Table 2.5,Availability of human resources in the test-checked PHCs,Main report,40,table-2-5.csv,Cell text checked against two PDF text readers.
+Chart 2.7,Non-availability of manpower in the 14 test-checked PHCs,Main report,40,chart-2-7.csv,Counted PHCs at each bar endpoint and cross-checked all three counts against Table 2.5 on PDF page 40.
+Table 2.6,Sanctioned strength and persons-in-position in AYUSH health institutions,Main report,41,table-2-6.csv,Cell text checked against two PDF text readers.
+Table 2.7,Vacancies in the cadre of teaching and non-teaching staff in two MCHs,Main report,"42, 43",table-2-7.csv,Cell text checked against two PDF text readers.
+Table 2.8,"Manpower position for diagnostic services, in the test-checked DHHs",Main report,45,table-2-8.csv,Cell text checked against two PDF text readers.
+Table 2.9,Manpower position in the test-checked MCHs,Main report,45,table-2-9.csv,Cell text checked against two PDF text readers.
+Table 2.10,Availability of human resources in the Maternity Wings of DHHs,Main report,46,table-2-10.csv,Cell text checked against two PDF text readers.
+Table 2.11,"Staff available in the SNCUs of the test-checked DHHs, as of March 2022",Main report,47,table-2-11.csv,Cell text checked against two PDF text readers.
+Table 2.12,Staffing pattern for blood banks,Main report,48,table-2-12.csv,Cell text checked against two PDF text readers.
+Chart 3.1,"Requirement, availability and shortage of healthcare facilities in Odisha",Main report,54,chart-3-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Map 3.1,Percentage of shortages of PHCs in the districts across the State,Main report,55,map-3-1.csv,Printed district percentages transcribed from the source map.
+Map 3.2,Percentage of shortages of SCs in the districts across the State,Main report,55,map-3-2.csv,Districts transcribed with the percentage bands shown in the map legend.
+Table 3.1,Healthcare facilities available in the State,Main report,56,table-3-1.csv,Cell text checked against two PDF text readers.
+Figure 3.1,Flow of outpatient services,Main report,57,,Source only · Outpatient services flowchart.
+Chart 3.2,Availability of OPD Services in the test-checked DHHs,Main report,57,chart-3-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.2,Availability of specialised OPD services in the test-checked CHCs,Main report,58,table-3-2.csv,Cell text checked against two PDF text readers.
+Table 3.3,OPD patients in the test-checked DHHs,Main report,"58, 59",table-3-3.csv,Cell text checked against two PDF text readers.
+Table 3.4,"OPD patients in the test-checked CHCs, during FYs 2016-17 to 2021-",Main report,59,table-3-4.csv,Cell text checked against two PDF text readers.
+Table 3.5,"Average OPD cases⁴⁰ per doctor per day, in sampled weeks during FYs 2017-18 to 2021-22 in test-checked DHHs",Main report,60,table-3-5.csv,Cell text checked against two PDF text readers.
+Table 3.6,Average OPD patient load per doctor per day in sampled weeks in the test-checked CHCs,Main report,60,table-3-6.csv,Cell text checked against two PDF text readers.
+Table 3.7,Availability of IPD services in the test-checked DHHs,Main report,63,table-3-7.csv,Cell text checked against two PDF text readers.
+Chart 3.3,Availability of IPD Services in 14 sampled CHCs,Main report,64,chart-3-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.8,Bed occupancy rate of the test-checked DHHs/ MCHs,Main report,65,table-3-8.csv,Cell text checked against two PDF text readers.
+Chart 3.4,Average LAMA Rate in the test-checked DHHs,Main report,67,chart-3-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.9,Availability of beds and equipment in ICUs,Main report,72,table-3-9.csv,Cell text checked against two PDF text readers.
+Table 3.10,Health indicators of the State vis-à-vis national average,Main report,74,table-3-10.csv,Cell text checked against two PDF text readers.
+Chart 3.5,Percentage of C-Section deliveries compared to total deliveries in the test-checked DHHs,Main report,78,,"Source only · Delivery counts are unlabelled, although the percentage series is labelled."
+Table 3.11,"Number of neonates admitted, discharged and referred to SNCUs",Main report,80,table-3-11.csv,Cell text checked against two PDF text readers.
+Chart 3.6,Availability of OT services in the seven test-checked DHHs,Main report,80,chart-3-6.csv,Bars end on integer gridlines. The report explicitly confirms the zero for emergency OT on PDF page 81.
+Chart 3.7,Availability of OT services in the14 tests-checked CHCs,Main report,81,chart-3-7.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.12,Average surgeries per surgeon during 2021-22,Main report,82,table-3-12.csv,Cell text checked against two PDF text readers.
+Table 3.13,Documentation of OT Procedure in the test-checked DHHs,Main report,83,table-3-13.csv,Cell text checked against two PDF text readers.
+Table 3.14,"Documentation of OT Procedure in the test-checked CHCs, which had OT facility",Main report,83,table-3-14.csv,Cell text checked against two PDF text readers.
+Chart 3.8,Availability of Radiology services in the test-checked DHHs,Main report,84,,Source only · HSG and X-ray -500 MA have neither bars nor printed zeros.
+Chart 3.9,Availability of Radiology services in the test-checked CHCs,Main report,85,chart-3-9.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.15,"Radiology equipment, functioning without AERB license",Main report,85,table-3-15.csv,Cell text checked against two PDF text readers.
+Table 3.16,Availability of pathological investigations in the test-checked DHHs/ CHCs,Main report,"86, 87",table-3-16.csv,Cell text checked against two PDF text readers.
+Table 3.17,Details of ambulances available in the test-checked DHHs,Main report,"92, 93",table-3-17.csv,Cell text checked against two PDF text readers.
+Chart 3.10,"Number of calls received, attended and services availed (Figures in lakh)",Main report,94,chart-3-10.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.18,Requirement and availability of registration counters,Main report,98,table-3-18.csv,Cell text checked against two PDF text readers.
+Chart 3.11,Average patient load per counter per hour,Main report,99,chart-3-11.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 4.1,Number of drugs and medical consumables indented and supplied,Main report,106,chart-4-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 4.1,"Supply of essential drugs/ medical consumables, during FYs 2019-20 to 2021-22",Main report,107,table-4-1.csv,Cell text checked against two PDF text readers.
+Table 4.2,"Minimum stock of drugs, required to be available in hospitals",Main report,108,table-4-2.csv,Cell text checked against two PDF text readers.
+Table 4.3,Non-availability of essential drugs in the test-checked hospitals,Main report,109,table-4-3.csv,Cell text checked against two PDF text readers.
+Table 4.4,Stock-out of critical drugs in the test-checked hospitals (period in days),Main report,"109, 110",table-4-4.csv,Cell text checked against two PDF text readers.
+Table 4.5,Availability of DDCs in the test-checked DHHs,Main report,111,table-4-5.csv,Cell text checked against two PDF text readers.
+Table 4.6,Deficiencies in the storage of drugs,Main report,113,table-4-6.csv,Cell text checked against two PDF text readers.
+Table 4.7,Details of expired drugs,Main report,115,table-4-7.csv,Cell text checked against two PDF text readers.
+Table 4.8,"Details of indenting, supply and utilisation of Metformin tablets",Main report,115,table-4-8.csv,Cell text checked against two PDF text readers.
+Table 4.9,Consumption pattern and indents of Cefadroxil 500 mg tablets (in lakh),Main report,116,table-4-9.csv,Cell text checked against two PDF text readers.
+Table 4.10,Details of EIF indented and supplied during FYs 2016-17 to 2021-22,Main report,118,table-4-10.csv,Cell text checked against two PDF text readers.
+Table 4.11,Availability of equipment in the test-checked DHHs,Main report,119,table-4-11.csv,Cell text checked against two PDF text readers.
+Table 4.12,Availability of essential equipment in the OTs of the test-checked DHHs,Main report,"119, 120",table-4-12.csv,Cell text checked against two PDF text readers.
+Table 4.13,Idling of equipment,Main report,120,table-4-13.csv,Cell text checked against two PDF text readers.
+Table 4.14,Shortage of equipment in maternity wing of the DHHs,Main report,121,table-4-14.csv,Cell text checked against two PDF text readers.
+Table 4.15,Availability of essential equipment in SNCU of DHHs,Main report,"121, 122",table-4-15.csv,Cell text checked against two PDF text readers.
+Chart 4.2,Availability of OT equipment,Main report,125,chart-4-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 4.16,Availability of equipment in the test-checked MCHs,Main report,"126, 127",table-4-16-p126-part1.csv | table-4-16-p127-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Table 4.17,Equipment available in the test-checked MCHs,Main report,128,table-4-17.csv,Cell text checked against two PDF text readers.
+Table 4.18,Availability of essential equipment in the OTs of the sampled MCHs,Main report,129,table-4-18.csv,Cell text checked against two PDF text readers.
+Table 4.19,Equipment lying in the sub-stores of the test-checked DHHs,Main report,130,table-4-19.csv,Cell text checked against two PDF text readers.
+Table 4.20,"Details of equipment, not put to use after procurement",Main report,131,table-4-20.csv,Cell text checked against two PDF text readers.
+Table 4.21,"Equipment received and supplied by OSMCL, for Covid-19",Main report,136,table-4-21.csv,Cell text checked against two PDF text readers.
+Table 4.22,Details of Oxygen Generation Plants in test-checked DHHs,Main report,137,table-4-22.csv,Cell text checked against two PDF text readers.
+Table 5.1,"Status of works approved by NHM, Odisha (amount in ₹ lakh)",Main report,144,table-5-1.csv,Cell text checked against two PDF text readers.
+Table 5.2,Idle infrastructure in the test-checked MCHs,Main report,146,table-5-2.csv,Cell text checked against two PDF text readers.
+Table 5.3,Details of clinics/ wards which were not available in the test-checked DHHs,Main report,152,table-5-3.csv,Cell text checked against two PDF text readers.
+Table 5.4,Availability of clinical wards in the test-checked MCHs,Main report,154,table-5-4.csv,Cell text checked against two PDF text readers.
+Table 5.5,Requirement and availability of beds in the test-checked DHHs,Main report,156,table-5-5.csv,Cell text checked against two PDF text readers.
+Table 5.6,Sanctioned strength and functional beds in the test checked CHCs,Main report,157,table-5-6.csv,Cell text checked against two PDF text readers.
+Table 5.7,Details of proposals to increase the bed strength,Main report,159,table-5-7.csv,Cell text checked against two PDF text readers.
+Table 5.8,Availability of infrastructure in the test-checked DHHs,Main report,161,table-5-8.csv,Cell text checked against two PDF text readers.
+Table 5.9,Availability of residential quarters in the test-checked DHHs,Main report,162,table-5-9.csv,Cell text checked against two PDF text readers.
+Table 6.1,Budget allocation and expenditure on the health sector (Amount in ₹,Main report,169,table-6-1.csv,Cell text checked against two PDF text readers.
+Chart 6.1,Revenue and Capital Expenditure in health sector during 2017-22,Main report,170,chart-6-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 6.2,Allocation and expenditure under Revenue and Capital heads,Main report,"170, 171",table-6-2.csv,Cell text checked against two PDF text readers.
+Table 6.3,Health expenditure vis-à-vis GSDP (Amount in ₹ crore),Main report,171,table-6-3.csv,Cell text checked against two PDF text readers.
+Chart 6.2,Percentage of health budget and expenditure to GSDP,Main report,172,chart-6-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 6.4,Receipt and utilisation of funds under NHM (₹ in crore),Main report,174,table-6-4.csv,Cell text checked against two PDF text readers.
+Table 6.5,Receipt and release of funds for Covid-19 management (₹ in crore),Main report,176,table-6-5.csv,Cell text checked against two PDF text readers.
+Table 6.6,"Budget and Expenditure of funds, under ECRP-II (₹ in lakh)",Main report,178,table-6-6.csv,Cell text checked against two PDF text readers.
+Table 6.7,Irregularities in the bills claimed by the DCHs (₹ in crore),Main report,"179, 180",table-6-7.csv,Cell text checked against two PDF text readers.
+Table 6.8,Non-deduction of cost of PPE kits distributed to DCHs,Main report,"180, 181",table-6-8.csv,Cell text checked against two PDF text readers.
+Table 6.9,Excess payment to M/s Hi- Tech Hospital,Main report,183,table-6-9.csv,Cell text checked against two PDF text readers.
+Table 6.10,Excess payments made to the DCHs,Main report,183,table-6-10.csv,Cell text checked against two PDF text readers.
+Table 6.11,Excess payment of fixed charges (Amount in ₹),Main report,184,table-6-11.csv,Cell text checked against two PDF text readers.
+Table 6.12,Excess payment to M/s Aditya Ashwini Hospital,Main report,185,table-6-12.csv,Cell text checked against two PDF text readers.
+Table 6.13,DCHs with sanctioned beds in Cuttack,Main report,186,table-6-13.csv,Cell text checked against two PDF text readers.
+Table 6.14,Irregular payments made towards diet allowance (Amount in ₹),Main report,187,table-6-14.csv,Cell text checked against two PDF text readers.
+Table 6.15,Irregular diet allowance paid to Ashwini Hospital,Main report,188,table-6-15.csv,Cell text checked against two PDF text readers.
+Table 7.2,"Availability of manpower under NMHP in the test-checked DHHs, as of March 2022",Main report,194,table-7-2.csv,Cell text checked against two PDF text readers.
+Table 7.1,Manpower position under NMHP,Main report,194,table-7-1.csv,Cell text checked against two PDF text readers.
+Table 7.3,"Receipt and Expenditure under NMHP, during FYs 2016-17 to 2021-",Main report,195,table-7-3.csv,Cell text checked against two PDF text readers.
+Chart 7.1,Percentage expenditure of available funds under NMHP during 2016-22,Main report,196,,Source only · Fund and expenditure bars lack exact printed values.
+Table 7.4,"Receipt and Expenditure under NPHCE, during FYs 2016-17 to",Main report,197,table-7-4.csv,Cell text checked against two PDF text readers.
+Table 7.5,Manpower position under NTEP,Main report,198,table-7-5.csv,Cell text checked against two PDF text readers.
+Table 7.6,Manpower position under NLEP,Main report,200,table-7-6.csv,Cell text checked against two PDF text readers.
+Table 7.7,Number of cases during 2017-2021,Main report,202,table-7-7.csv,Cell text checked against two PDF text readers.
+Table 7.8,Target and achievement for screening,Main report,203,table-7-8.csv,Cell text checked against two PDF text readers.
+Table 7.9,Availability of manpower for MHTs,Main report,204,table-7-9.csv,Cell text checked against two PDF text readers.
+Table 8.1,HCFs functioning in the State,Main report,210,table-8-1.csv,Cell text checked against two PDF text readers.
+Table 8.2,CEs functioning with valid registration in the test-checked districts,Main report,216,table-8-2.csv,Cell text checked against two PDF text readers.
+Table 9.1,Comparison of some Indicators with the national average,Main report,222,table-9-1.csv,Cell text checked against two PDF text readers.
+Table 9.2,"Status of health indicators of Odisha, as compared to the National average",Main report,"224, 225",table-9-2.csv,Cell text checked against two PDF text readers.
+Appendix 1.1,Medical Colleges and Hospitals in the State at the end of 2022-23,Appendix,229,appendix-1-1.csv,Cell text checked against two PDF text readers.
+Appendix 1.2,Organisational structure of the Health and Family Welfare Department,Appendix,230,,Source only · organisational structure diagram.
+Appendix 1.3,Sampling of units for the Performance Audit,Appendix,231,appendix-1-3.csv,Cell text checked against two PDF text readers.
+Appendix 2.1,"District-wise sanctioned strength and persons-in-position of doctors, nurses and paramedics",Appendix,"232, 233",appendix-2-1.csv,Cell text checked against two PDF text readers.
+Appendix 2.2,"Manpower availability in the DHHs of the State, as on 31 March 2022",Appendix,234,appendix-2-2.csv,Cell text checked against two PDF text readers.
+Appendix 2.3,"Department-wise availability of specialists in the DHHs of the State, as on 31 March 2022 Ophthalmology",Appendix,"235, 236",appendix-2-3.csv,Cell text checked against two PDF text readers.
+Appendix 2.4,"Availability of Manpower in the CHCs of the State, as on 31 March 2022",Appendix,237,appendix-2-4.csv,Cell text checked against two PDF text readers.
+Appendix 2.5,"Availability of Manpower in the PHCs of the State, as on 31 March 2022",Appendix,238,appendix-2-5.csv,Cell text checked against two PDF text readers.
+Appendix 2.6,Availability of Doctors in the test-checked CHCs,Appendix,"239, 240, 241",appendix-2-6-p239-part1.csv | appendix-2-6-p239-part2.csv | appendix-2-6-p240-part3.csv | appendix-2-6-p241-part4.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix 2.7,"Availability of Manpower in the SCs of the State, as on 31 March 2022 Sanctioned",Appendix,242,appendix-2-7.csv,Cell text checked against two PDF text readers.
+Appendix 2.8,Availability of human resources under AYUSH (Ayurvedic),Appendix,"243, 244",appendix-2-8.csv,Cell text checked against two PDF text readers.
+Appendix 2.9,Availability of human resources under AYUSH (Homeopathy),Appendix,"245, 246",appendix-2-9.csv,Cell text checked against two PDF text readers.
+Appendix 2.10,Availability of human resources under AYUSH (UNANI),Appendix,"247, 248",appendix-2-10.csv,Cell text checked against two PDF text readers.
+Appendix 2.11,Manpower availability (Teaching) in the Medical College & hospitals of the State as on 31 March 2022,Appendix,249,appendix-2-11.csv,Cell text checked against two PDF text readers.
+Appendix 2.12,"Availability of Manpower (Non-Teaching Clinical) in the Medical College & hospitals of the State, as on 31 March 2022",Appendix,250,appendix-2-12.csv,Cell text checked against two PDF text readers.
+Appendix 3.1,"District-wise shortage of CHCs, PHCs and SCs",Appendix,251,appendix-3-1.csv,Cell text checked against two PDF text readers.
+Appendix 3.2,District-wise sanctioned and available HCIs under AYUSH,Appendix,252,appendix-3-2.csv,Cell text checked against two PDF text readers.
+Appendix 3.3,"Availability of OPD Services at DHHs of the State, as on 31 March 2022",Appendix,253,appendix-3-3.csv,Cell text checked against two PDF text readers.
+Appendix 3.4,Department-wise OPD patients in the test-checked DHHs,Appendix,"254, 255, 256",appendix-3-4.csv,Cell text checked against two PDF text readers.
+Appendix 3.5,OPD cases per doctor per annum in the test-checked DHHs District Headquarter Hospitals,Appendix,257,appendix-3-5.csv,Cell text checked against two PDF text readers.
+Appendix 3.6,"Availability of IPD Services in the DHHs, as on 31st March 2022",Appendix,258,appendix-3-6.csv,Cell text checked against two PDF text readers.
+Appendix 3.7,"Availability of IPD Services in the test-checked CHCs, as on 31 March 2022",Appendix,259,appendix-3-7.csv,Cell text checked against two PDF text readers.
+Appendix 3.8,"Availability of Line Services in the DHHs, as on 31 March 2022 Accident",Appendix,"260, 261",appendix-3-8.csv,Cell text checked against two PDF text readers.
+Appendix 3.9,Shortage of equipment in the Central Casualty Departments of the test-checked MCHs,Appendix,262,appendix-3-9.csv,Cell text checked against two PDF text readers.
+Appendix 3.10,"Availability of Maternal and Child Care services and availability of Beds in DHHs, as on 31 March 2022 Availability of",Appendix,263,appendix-3-10.csv,Cell text checked against two PDF text readers.
+Appendix 3.11,"Surgeries per surgeon per annum in the test-checked DHHs, during FYs 2016-17 to 2021-22",Appendix,"264, 265",appendix-3-11.csv,Cell text checked against two PDF text readers.
+Appendix 3.12,Availability of 108-Ambulances in the State,Appendix,266,appendix-3-12.csv,Cell text checked against two PDF text readers.
+Appendix 4.1,"Short and excess supply of essential medicines, compared to the approved/ indented quantities",Appendix,267,appendix-4-1.csv,Cell text checked against two PDF text readers.
+Appendix 4.2,"Equipment, not put to use, in MCHs",Appendix,"268, 269, 270, 271, 272, 273, 274, 275",appendix-4-2.csv,Cell text checked against two PDF text readers.
+Appendix 4.3,"Excess expenditure, due to procurement of EIF higher than contract price of OSMCL",Appendix,276,appendix-4-3.csv,Cell text checked against two PDF text readers.
+Appendix 4.4,"Defunct equipment in various departments of MKCG MCH, as per data maintained by M/s KTPL",Appendix,"277, 278, 279, 280",appendix-4-4.csv,Cell text checked against two PDF text readers.
+Appendix 5.1,"Availability of beds in DHHs, as on 31 March 2022",Appendix,281,appendix-5-1.csv,Cell text checked against two PDF text readers.
+Appendix 6.1,Irregular payments made to M/s Neelachal Hospital,Appendix,"282, 283",appendix-6-1.csv,Cell text checked against two PDF text readers.
+Appendix 6.2,Inadmissible payments made towards more bed occupancy,Appendix,284,appendix-6-2.csv,Cell text checked against two PDF text readers.
+Appendix 7.1,Ayushman Bharat (Operationalisation of Health and Wellness centres),Appendix,"285, 286",appendix-7-1.csv,Cell text checked against two PDF text readers.
+Appendix 8.1,"Inspection of the test-checked CEs Display of certificates, like CE registration, PCPNDT, etc. & rate",Appendix,"287, 288, 289",appendix-8-1.csv,Cell text checked against two PDF text readers.

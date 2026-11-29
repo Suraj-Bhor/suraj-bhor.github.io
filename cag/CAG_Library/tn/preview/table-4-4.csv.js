@@ -1,0 +1,1 @@
+window.csvPreview["table-4-4.csv"]=[["Sl.\nNo.", "Failed more than two\ntimes", "Number of instances\ndrugs returned\nfrom hospitals", "Quantity", "Amount\n(₹ in lakh)"], ["1", "Same Supplier, Same Drug", "1,244", "50,67,494", "72.11"], ["2", "Same Tender, Same Supplier", "4,048", "1,80,27,784", "260.91"]];

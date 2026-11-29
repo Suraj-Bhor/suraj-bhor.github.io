@@ -1,0 +1,1 @@
+window.csvPreview["table-7-6.csv"]=[["Name of the post", "Sanctioned strength", "Available", "Vacancy"], ["District Leprosy Officer", "31", "14", "17"], ["Non-medical Supervisor", "86", "2", "84"], ["Para medical worker", "405", "54", "351"], ["District Leprosy\nConsultant", "22", "17", "5"]];

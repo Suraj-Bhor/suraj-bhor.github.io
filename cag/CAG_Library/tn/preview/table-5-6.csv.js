@@ -1,0 +1,1 @@
+window.csvPreview["table-5-6.csv"]=[["Name of the sampled\nHCF", "Authorised\nBed Strength", "Beds\navailable", "Deficit", ""], ["", "", "", "In number", "In per cent"], ["TKH, Karai", "60", "36", "24", "40"], ["Block PHC, Naducauvery", "30", "23", "7", "23"], ["PHC, Kurangani", "6", "4", "2", "33"]];

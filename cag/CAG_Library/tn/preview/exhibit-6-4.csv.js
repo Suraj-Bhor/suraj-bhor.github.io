@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-6-4.csv"]=[["Category", "Allotment (₹ in crore)", "Expenditure (₹ in crore)"], ["Primary", "18,551.00", "18,329.90"], ["Secondary", "8,288.89", "8,266.08"], ["Tertiary", "26,709.18", "25,629.88"]];

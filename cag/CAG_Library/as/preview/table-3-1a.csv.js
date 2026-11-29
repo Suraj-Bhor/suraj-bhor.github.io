@@ -1,0 +1,1 @@
+window.csvPreview["table-3-1a.csv"]=[["Category", "Manpower requirement as per\nIPHS based on actual bed strength", "MIP", "Shortfall (+) / Excess (-)\n(per cent)"], ["Doctors", "892", "760", "132 (15)"], ["Nursing Staff", "2,205", "2,065", "140 (06)"], ["Paramedics", "1,095", "494", "601 (55)"]];

@@ -1,0 +1,66 @@
+﻿Sl. No.,Name of patient,"Date of
+Admission","Date of
+Discharge","Report of MO,
+Balakati as on
+14-7-21","DCH
+claimed","No of days
+stayed","Fraudulently
+Claimed
+(Amount in ₹)","Report of MO,CHC
+Balakati"
+1.,****** Das,23-6-21,10-8-21,General,"Fully
+HDU",49,"4,04,250","Semicritical, 2lt
+Oxygen"
+2.,****** Prusty,25-6-21,10-8-21,General,"Fully
+HDU",47,"3,87,750","Stable, Room air"
+3.,****** Mallick,26-6-21,11-8-21,General,"Fully
+HDU",47,"3,87,750","Stable, Room air"
+4.,****** Nayak,27-6-21,26-7-21,General,Fully ICU,30,"3,07,500","Stable, 2lt Oxygen"
+5.,****** Mansingh,27-6-21,26-7-21,General,"Fully
+HDU",30,"2,47,500","Stable, Room air"
+6.,****** Barik,28-6-21,13-8-21,General,"Fully
+HDU",47,"3,87,750","Stable, 2lt Oxygen"
+7.,****** Digal,29-6-21,15-8-21,General,"Fully
+HDU",48,"3,96,000","Semicritical, 2lt
+Oxygen"
+8.,****** Sahoo,29-6-21,15-8-21,General,"Fully
+HDU",48,"3,96,000","Stable, Room air"
+9.,****** Bhoi,1-7-21,15-8-21,General,"Fully
+HDU",46,"3,79,500","Stable, Room air"
+10.,****** Nayak,3-7-21,10-8-21,General,"Fully
+HDU",39,"3,63,000","Stable, Room air"
+11.,****** Mahakud,3-7-21,27-7-21,General,"Fully
+HDU",25,"2,06,250","Stable, Room air"
+12.,****** Patra,6-7-21,15-8-21,General,Fully ICU,41,"4,20,250","Stable, Room air"
+13.,****** Ray,6-7-21,18-8-21,HDU,Fully ICU,44,"18,000",Critical
+14.,****** Harichandan,5-7-21,14-8-21,HDU,Fully ICU,41,"20,000",Critical
+15.,****** Pradhan,2-7-21,11-8-21,HDU,Fully ICU,41,"26,000",Critical
+16.,****** Mangaraj,1-7-21,9-8-21,HDU,Fully ICU,40,"28,000",Critical
+17.,****** Sahoo,30-6-21,26-7-21,HDU,Fully ICU,27,"54,000","Room Air, semi
+critical"
+18.,****** Khatai,30-6-21,27-7-21,HDU,Fully ICU,28,"56,000","Room Air, semi
+critical"
+19.,****** Roula,28-6-21,12-8-21,HDU,Fully ICU,46,"92,000",Critical
+20.,******,6-7-21,1-8-21,-,ICU,27,"3,32,000","Admission after
+scheduled date"
+21.,****** Swain,6-7-21,14-8-21,-,ICU,40,"4,80,000","Admission after
+scheduled date"
+22.,****** Dash,6-7-21,15-8-21,-,ICU,41,"4,92,000","Admission after
+scheduled date"
+23.,****** Mohanty,6-7-21,15-8-21,-,ICU,41,"4,92,000","Admission after
+scheduled date"
+24.,****** Parida,6-7-21,15-8-21,-,HDU,41,"4,10,000","Admission after
+scheduled date"
+25.,****** Pal,6-7-21,15-8-21,-,HDU,41,"4,10,000","Admission after
+scheduled date"
+26.,****** Behera,6-7-21,15-8-21,-,ICU,41,"4,92,000","Admission after
+scheduled date"
+27.,****** Rao,6-7-21,15-8-21,-,ICU,41,"4,92,000","Admission after
+scheduled date"
+28.,****** Patra,6-7-21,15-8-21,-,ICU,41,"4,92,000","Admission after
+scheduled date"
+29.,****** Ray,6-7-21,15-8-21,-,ICU,41,"4,10,000","Admission after
+scheduled date"
+30.,****** Muduli,6-7-21,30-7-21,-,ICU,25,"3,07,000","Admission after
+scheduled date"
+Total,,,,,,,"93,86,500",

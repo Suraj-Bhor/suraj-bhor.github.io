@@ -1,0 +1,1 @@
+window.csvPreview["table-4-12.csv"]=[["Name of DH", "AERB status of Radiology department", ""], ["", "CT Scan", "X-ray"], ["DH Nagaon", "Yes", "No"], ["DH Kokrajhar", "Yes", "No"], ["DH Tinsukia", "Yes", "No"], ["DH Sonapur", "Service not available during 2014-19", ""], ["DH Hailakandi", "Yes", "No"], ["DH Diphu", "Service not available", "Yes"], ["JMCH", "Yes", "Yes"]];

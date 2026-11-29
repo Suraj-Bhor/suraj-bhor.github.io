@@ -1,0 +1,1 @@
+window.csvPreview["chart-3-4.csv"]=[["Hospital", "No. Of Medicines required as per EDL", "No. Of medicines available"], ["DH, Nagaon", "320", "244"], ["DH, Kokrajhar", "320", "149"], ["DH, Tinsukia", "320", "158"], ["DH, Sonapur", "320", "291"], ["DH, Hailakandi", "320", "244"], ["DH, Diphu", "320", "250"], ["JMCH", "498", "291"]];

@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-3-19.csv"]=[["Category", "Percentage of LSCS deliveries"], ["MCHs", "46"], ["DHQHs", "51"], ["TKHs", "55"], ["NTKHs", "28"], ["BPHCs", "17"], ["Upgraded PHCs", "10"], ["PHCs", "12"], ["Urban PHCs", "39"]];

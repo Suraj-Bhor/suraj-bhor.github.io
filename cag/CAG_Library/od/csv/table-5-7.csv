@@ -1,0 +1,14 @@
+﻿Type of Health facility,Existing capacity,"Proposed bed
+capacity for each"
+"Community Health
+Centres",6 CHCs with 30 beds,50
+,54 CHCs with less than 30 beds,30
+"Sub-Divisional
+Hospitals",4 SDHs with less than 40 beds,50
+,1 SDH with 10 beds,100
+,8 SDHs with 40 and more beds,100
+"District Headquarter
+Hospitals",1 DHH with 60 beds,150
+,12 DHHs with 92 to 186 beds,200
+,12 DHHs with 99 to 225 beds,300
+,1 DHH with 576 beds,600

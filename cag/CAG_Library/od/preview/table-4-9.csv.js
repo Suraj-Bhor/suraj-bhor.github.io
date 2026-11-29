@@ -1,0 +1,1 @@
+window.csvPreview["table-4-9.csv"]=[["DHH", "Opening\nstock", "Consumed quantity (in lakh)", "", "", "Indent", "Consump-\ntion", "Expired\nquantity"], ["", "", "2018-19", "2019-20", "2020-21", "", "", ""], ["Sundargarh\n(2020-21)", "2.91", "8.11", "10.05", "", "20.00", "5.07", "1.33"], ["Bhadrak\n(2021-22)", "13.93", "", "11.04", "11.12", "19.23", "2.17", "13.10"]];

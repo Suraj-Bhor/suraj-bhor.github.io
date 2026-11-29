@@ -1,0 +1,1 @@
+window.csvPreview["chart-4-2.csv"]=[["Name of equipment", "Number of CHCs"], ["Trolley for patients", "13"], ["Operation Table (Major)", "12"], ["Sterilizer", "12"], ["Suction Apparatus", "11"], ["Shadow less lamp (Portable)", "9"], ["Shadow less lamp (Ceiling)", "9"], ["Operation Table (Minor)", "8"], ["X-ray view box", "7"], ["Diathermy machine", "3"]];

@@ -1,0 +1,12 @@
+﻿"Name of
+Hospital",Bed Strength,Number of equipment,,"Shortage
+(per cent)",Number of equipment,
+,,Required,Available,,Functional,Non-functional
+Nagaon,201-300,65,27,38 (58),25,2
+Kokrajhar,101-200,39,20,19 (48),17,3
+Hailakandi,100,39,27,12 (30),17,10
+Tinsukia,201-300,65,30,35 (53),29,1
+Sonapur,101-200,39,17,22 (56),17,0
+Diphu,101-200,39,17,22 (56),15,2
+JMCH*,500,529,283,246 (46),281,2
+Total,,815,421,394 (52),401,20

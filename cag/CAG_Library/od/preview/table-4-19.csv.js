@@ -1,0 +1,1 @@
+window.csvPreview["table-4-19.csv"]=[["DHH", "Types of equipment", "Numbers of\nequipment", "Cost of the\nequipment (₹ in lakh)"], ["Bhadrak", "29", "456", "174.53"], ["Dhenkanal", "17", "423", "192.60"], ["Sundargarh", "11", "747", "87.07"], ["Total", "57", "1,626", "454.20"]];

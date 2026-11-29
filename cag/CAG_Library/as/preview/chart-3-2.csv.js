@@ -1,0 +1,1 @@
+window.csvPreview["chart-3-2.csv"]=[["Hospital", "Ratio of Nurse to Doctor"], ["DH Nagaon", "3.5"], ["DH Kokrajhar", "2.7"], ["DH Tinsukia", "3.2"], ["DH Sonapur", "1.9"], ["DH Hailakandi", "3.3"], ["DH Diphu", "1.8"], ["JMCH", "2.9"]];

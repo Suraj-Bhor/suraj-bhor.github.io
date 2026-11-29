@@ -1,0 +1,15 @@
+﻿Type,Indicator,Numerator,Denominator
+"Productivity of
+hospital",BOR (in per cent),Total of bed days X 100,"Total no. of functional beds X
+Number of days in month"
+"Efficiency of
+hospital",ROR (in per cent),"Total no. of cases referred
+to higher facility",Total no. of admissions
+"Clinical care
+capability","Average Length of Stay
+(ALoS)","Mid-night count of
+patients",Total no. of IPD patients
+"Service quality
+of hospital","Left Against Medical
+Advice (LAMA)","Total no. of LAMA X
+1000",Total no. of admissions

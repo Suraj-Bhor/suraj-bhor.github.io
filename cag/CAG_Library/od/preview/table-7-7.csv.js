@@ -1,0 +1,1 @@
+window.csvPreview["table-7-7.csv"]=[["Name of the disease", "No. of cases", "No. of\ndeaths"], ["Malaria", "5,20,991", "58"], ["Filaria", "4,25,072", "NA"], ["Japanese Encephalitis", "450", "2"], ["Dengue", "21,158", "15"], ["Chikungunya", "53", "0"]];

@@ -1,0 +1,1 @@
+window.csvPreview["chart-6-1.csv"]=[["Expenditure", "Percentage"], ["Revenue Expenditure", "87%"], ["Capital Expenditure", "13%"]];

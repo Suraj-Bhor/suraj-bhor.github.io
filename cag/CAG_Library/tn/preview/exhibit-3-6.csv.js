@@ -1,0 +1,1 @@
+window.csvPreview["exhibit-3-6.csv"]=[["Category", "No. of sampled HCFs", "Average daily patient load per registration counter"], ["DHQHs", "5", "490"], ["TKHs", "6", "351"], ["NTKHs", "5", "400"], ["Block PHCs", "10", "163"], ["UPHCs", "3", "121"], ["PHCs", "6", "115"], ["Urban PHCs", "7", "141"]];

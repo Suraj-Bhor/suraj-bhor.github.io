@@ -1,0 +1,67 @@
+﻿Source item,Caption,Section,PDF pages,CSV files,Verification / limitation
+Chart 1.1,Chart 1.1,Main report,25,,Source only · Healthcare tiers diagram.
+Chart 1.2,Comparison of Birth rate and Death rate of Assam with National average,Main report,26,chart-1-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 1.3,Audit Domains,Main report,27,,Source only · Audit domains diagram.
+Table 2.1,Budget and Expenditure of State and on Health & Family Welfare (2014-19),Main report,33,table-2-1.csv,Cell text checked against two PDF text readers.
+Chart 2.1,Component wise expenditure (₹ in crore),Main report,34,chart-2-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 2.2,"Details of Budget allocation, expenditure and savings under object head Supplies & materials, Machinery & equipment and Major works",Main report,35,chart-2-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 2.3,Comparison of Expenditure on Health vis-à-vis GSDP of North Eastern States for the year 2017-18,Main report,36,chart-2-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 2.2,"Position of Receipts and Expenditure of NHM, Assam for the years 2014-19",Main report,36,table-2-2.csv,Cell text checked against two PDF text readers.
+Table 2.3,Healthcare programmes where the expenditure was less than 50 per cent during 2014-19,Main report,37,table-2-3.csv,Cell text checked against two PDF text readers.
+Table 3.1A,Availability of HR in DHs of Assam in comparison to actual Bed strength,Main report,41,table-3-1a.csv,Cell text checked against two PDF text readers.
+Table 3.1B,Availability of HR in DHs in comparison to Bed strength as per IPHS norms based on population (2011 Census),Main report,41,table-3-1b.csv,Cell text checked against two PDF text readers.
+Table 3.1C,Availability of HR in sampled DHs and JMCH,Main report,42,table-3-1c.csv,Cell text checked against two PDF text readers.
+Chart 3.1,Patient load per doctor in the selected DHs and JMCH,Main report,43,chart-3-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 3.2,Ratio of Nurse to Doctor in selected DHs and JMCH,Main report,43,chart-3-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.2,Trend of patient inflow in selected DHs and JMCH,Main report,44,table-3-2.csv,Cell text checked against two PDF text readers.
+Table 3.3,Norms for creation of health facilities,Main report,46,table-3-3.csv,Cell text checked against two PDF text readers.
+Chart 3.3,"Availability of SC, PHC, CHC",Main report,46,chart-3-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.4,Availability of Equipment at selected DHs,Main report,48,table-3-4.csv,Cell text checked against two PDF text readers.
+Table 3.5,Position of Cardiopulmonary Equipment at sampled DHs and JMCH,Main report,50,table-3-5.csv,Cell text checked against two PDF text readers.
+Table 3.6,Time taken to repair medical equipment,Main report,50,table-3-6.csv,Cell text checked against two PDF text readers.
+Table 3.7,"Availability of fund, for free drugs distribution scheme by NHM",Main report,52,table-3-7.csv,Cell text checked against two PDF text readers.
+Chart 3.4,Availability of Medicines in Sampled DHs and JMCH,Main report,52,chart-3-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 3.8,Stock out of Medicines,Main report,53,table-3-8.csv,Cell text checked against two PDF text readers.
+Table 3.9,Availability of prescribed medicines,Main report,53,table-3-9.csv,Cell text checked against two PDF text readers.
+Chart 4.1,Flow of patient services,Main report,57,,Source only · Patient services flowchart.
+Table 4.1,Hospital wise No. of registration counters,Main report,58,table-4-1.csv,Cell text checked against two PDF text readers.
+Chart 4.2,Patient load per hour per counter,Main report,59,chart-4-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Table 4.2,Waiting time for registration and between registration and Consultation with the doctor in the test-checked DHs,Main report,59,table-4-2-p59-part1.csv | table-4-2-p59-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Unnumbered table · OPD facilities,OPD facilities,Main report,60,unnumbered-table-opd-facilities.csv,All text cells exported. The photographic evidence is paired with its source cell in the preview and ZIP.
+Chart 4.3,IPD services in Hospitals,Main report,61,,Source only · IPD services diagram.
+Table 4.3,Status of In-patient services in test-checked District Hospitals,Main report,62,table-4-3.csv,Cell text checked against two PDF text readers.
+Table 4.4,Cases referred out during 2014-19 in test-checked DHs,Main report,62,table-4-4.csv,Cell text checked against two PDF text readers.
+Table 4.5,Requirement of Bed as per IPHS and bed available at DH,Main report,63,table-4-5.csv,Cell text checked against two PDF text readers.
+Table 4.6,Availability of ICU and Distance between DH and the nearest Tertiary Facility,Main report,64,table-4-6.csv,Cell text checked against two PDF text readers.
+Table 4.7,Availability of OTs and Surgeons as on 31 March 2019 in the test-checked Hospitals,Main report,64,table-4-7.csv,Cell text checked against two PDF text readers.
+Table 4.8,Position of equipment in OT of the sampled Hospitals,Main report,65,table-4-8.csv,Cell text checked against two PDF text readers.
+Table 4.9,Adequacy of equipment in emergency room,Main report,66,table-4-9.csv,Cell text checked against two PDF text readers.
+Table 4.10,Availability of X-ray machines in Sampled Hospitals,Main report,68,table-4-10.csv,Cell text checked against two PDF text readers.
+Table 4.11,Availability of ultrasonography equipment and human resource,Main report,69,table-4-11.csv,Cell text checked against two PDF text readers.
+Table 4.12,Position of AERB license in sample DHs,Main report,70,table-4-12.csv,Cell text checked against two PDF text readers.
+Table 4.13,Shortage/non-availability of laboratory equipment in the test-checked DHs,Main report,70,table-4-13.csv,Cell text checked against two PDF text readers.
+Table 4.14,Availability of laboratory technicians,Main report,71,table-4-14.csv,Cell text checked against two PDF text readers.
+Table 6.1,MMR and IMR of India and Assam for the period 2011-13 to 2016-18,Main report,83,table-6-1.csv,Cell text checked against two PDF text readers.
+Table 6.2,Details of Antenatal Care (ANC) done in Assam during 2014-15 to 2018-19,Main report,84,table-6-2.csv,Cell text checked against two PDF text readers.
+Table 6.3,Cases of maternal death in which MDR recorded lack of ANC as one of the reasons,Main report,84,table-6-3.csv,Cell text checked against two PDF text readers.
+Table 6.4,Institutional deliveries and delivery at home during 2014-19,Main report,85,table-6-4.csv,Cell text checked against two PDF text readers.
+Table 6.5,Number of women discharged within 48 hours of delivery in the selected Hospitals,Main report,85,table-6-5.csv,Cell text checked against two PDF text readers.
+Table 6.6,No. of newborn admitted in SNCU in test checked Hospitals during 2014-19,Main report,86,table-6-6.csv,Cell text checked against two PDF text readers.
+Unnumbered table · Equipment,Equipment,Main report,"86, 87",unnumbered-table-equipment.csv,Cell text checked against two PDF text readers.
+Table 6.7,Details of birth dose vaccination for newborn in the DHs during 2014-19,Main report,88,table-6-7.csv,Cell text checked against two PDF text readers.
+Table 6.8,Details of birth dose vaccination for newborn in the DH Nagaon and Hailakandi excluding admissions in SNCU,Main report,88,table-6-8.csv,Cell text checked against two PDF text readers.
+Table 6.9,Hospital wise stillbirths during 2014-19,Main report,89,table-6-9.csv,Cell text checked against two PDF text readers.
+Table 6.10,Position of neonatal deaths in the test-checked DHs during 2014-19,Main report,90,table-6-10.csv,Cell text checked against two PDF text readers.
+Table 6.11,Comparison of HMIS data with records of sampled DHs,Main report,90,table-6-11.csv,Cell text checked against two PDF text readers.
+Table 7.1,Categorisation and methodology of evaluating these OIs,Main report,95,table-7-1.csv,Cell text checked against two PDF text readers.
+Chart 7.1,Bed Occupancy Rate (BOR),Main report,95,chart-7-1.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 7.2,Average Referral Out Rate (2014-15 to 2018-19),Main report,96,chart-7-2.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 7.3,Average Length of Stay (ALoS),Main report,96,chart-7-3.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 7.4,Average LAMA (2014-15 to 2018-19),Main report,97,chart-7-4.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 7.5,Distribution of medicines supplied by the hospitals.,Main report,98,chart-7-5.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Chart 7.6,Satisfaction rating,Main report,98,chart-7-6.csv,Series and values read from the plotted labels or exact labelled gridlines.
+Appendix I,Statement on sample selection of District Hospitals on the basis of Z-score Normalisation,Appendix,103,appendix-i.csv,Cell text checked against two PDF text readers.
+Appendix II,"Position of doctors, nurses and paramedics against required beds capacity based on population of the district hospitals of the State",Appendix,"104, 105",appendix-ii-p104-part1.csv | appendix-ii-p105-part2.csv,Cell text checked against two PDF text readers. Separate CSVs preserve distinct panels or page layouts.
+Appendix III,Position of Equipment in the Clinical department of JMCH,Appendix,106,appendix-iii.csv,Cell text checked against two PDF text readers.
+Appendix IV,"Supply of Zero dose Hep-B, OPV and BCG vaccines to Districts and Percentage of Newborn administered the vaccines.",Appendix,107,appendix-iv.csv,Cell text checked against two PDF text readers.
+Appendix V,Patient Satisfaction Survey Report,Appendix,"108, 109, 110, 111",appendix-v-p108-part1.csv | appendix-v-p108-part2.csv | appendix-v-p109-part3.csv | appendix-v-p109-part4.csv | appendix-v-p109-part5.csv | appendix-v-p110-part6.csv,Survey responses and nested tables are separate panels. The nested tables also appear as text in their parent audit-analysis cells.

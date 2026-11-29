@@ -1,0 +1,1 @@
+window.csvPreview["table-3-4.csv"]=[["Location of\nDHQH", "Total Bed\nstrength", "ICU beds as per\nIPHS Norms", "ICU beds\navailable", "Shortage", "Shortfall of ICU\nbeds (In per cent)"], ["Cheyyar", "226", "23", "8", "15", "65"], ["Kumbakonam", "774", "77", "50", "27", "35"], ["Perambalur", "477", "48", "6", "42", "88"], ["Periyakulam", "296", "30", "6", "24", "80"]];

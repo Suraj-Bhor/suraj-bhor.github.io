@@ -1,0 +1,61 @@
+﻿"Sl
+No.",Sampled HCF,"Authorised Bed
+strength","Beds
+Available","Excess /
+Deficient"
+GOVERNMENT MEDICAL COLLEGE HOSPITALS,,,,
+1,Erode,510,"1,080",570
+2,Karur,700,"1,200",500
+3,Thanjavur,"1,466","1,478",12
+4,Theni,876,"1,126",250
+5,Tiruvannamalai,740,"1,003",263
+DISTRICT HEADQUARTERS HOSPITALS,,,,
+6,Cheyyar,226,226,0
+7,Erode,608,608,0
+8,Kumbakonam,774,774,0
+9,Perambalur,477,650,173
+10,Periyakulam,296,296,0
+TALUK HOSPITALS,,,,
+11,Andipatti,56,56,0
+12,Bhavani,124,124,0
+13,Karai,60,36,-24
+14,Manmangalam,60,60,0
+15,Orathanadu,72,72,0
+16,Thandarampattu,60,60,0
+NON-TALUK HOSPITALS,,,,
+17,Chinnamanur,54,54,0
+18,Kavandapadi,30,30,0
+19,Thanipadi,42,42,0
+20,Thirukkattupalli,26,26,0
+21,Velayuthapalayam,62,62,0
+RURAL PHCs,,,,
+BLOCK PHCs,,,,
+22,Chennimalai,30,30,0
+23,Chinnadharapuram,30,30,0
+24,Karapattu,30,30,0
+25,Modakurichi,30,30,0
+26,Naducauvery,30,23,-7
+27,Nammiyampattu,30,30,0
+28,Sivagiri,30,30,0
+29,Thingalur,30,30,0
+30,Vallam,30,30,0
+31,Vettavalam,30,30,0
+UPGRADED PHCs,,,,
+32,Ammapalayam,30,30,0
+33,Jamunamarathur,30,30,0
+34,Kadamalaigundu,30,30,0
+35,Chakkarapalli,6,6,0
+36,Kaikalathur,6,629,0
+37,Kurangani,6,4,-2
+38,Poondi,3,3,0
+39,Sandavasal,6,6,0
+ADDITIONAL PHCs,,,,
+40,Kadavur,6,6,0
+URBAN PHCs,,,,
+41,Erode (Gandhiji Road),10,10,0
+42,Gobichettipalayam,6,6,0
+43,Karur Town [Azad Road),14,14,0
+44,Kumbakonam (EVRM),6,6,0
+45,Thanjavur (Kallukulam),6,6,0
+46,Theni (Bommayagoundanpatti),6,6,0
+47,Tiruvannamalai (Central),6,6,0

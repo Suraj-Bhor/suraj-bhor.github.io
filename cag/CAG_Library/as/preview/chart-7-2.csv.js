@@ -1,0 +1,1 @@
+window.csvPreview["chart-7-2.csv"]=[["Hospital", "Average ROR in per cent"], ["Nagaon", "7.08"], ["Kokrajhar", "3.66"], ["Tinsukia", "8.42"], ["Sonapur", "26.52"], ["Hailakandi", "13.33"], ["Diphu", "3.31"]];

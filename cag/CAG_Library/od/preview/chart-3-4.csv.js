@@ -1,0 +1,1 @@
+window.csvPreview["chart-3-4.csv"]=[["Name of the DHHs", "Average LAMA Rate"], ["Bhadrak", "48"], ["Dhenkanal", "8"], ["Kandhamal", "42"], ["Nabarangpur", "52"], ["Nuapada", "59"], ["Puri", "35"], ["Sundargarh", "72"]];

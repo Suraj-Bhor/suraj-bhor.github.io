@@ -1,0 +1,1 @@
+window.csvPreview["table-2-3.csv"]=[["Specialists", "Bhadrak\n(336 beds)", "", "Dhenkanal\n(300 beds)", "", "Kandhamal\n(236 beds)", "", "Puri\n(451 beds)", ""], ["", "R", "A", "R", "A", "R", "A", "R", "A"], ["Surgery", "3", "5", "3", "1", "2", "2", "4", "5"], ["O &G", "4", "3", "4", "3", "3", "4", "6", "2"], ["Paediatrics", "4", "1", "4", "2", "3", "5", "5", "2"]];

@@ -1,0 +1,1 @@
+window.csvPreview["table-3-8.csv"]=[["Year", "Opening\nbalance", "Funds\nreceived", "Expenditure", "Balance (As on\nMarch 2022)"], ["2019-20", "0", "467.64", "467.64", "NIL"], ["2020-21", "0", "191.14", "191.14", "NIL"], ["2021-22", "0", "424.23", "424.23", "NIL"], ["Total", "", "1,083.01", "1,083.01", "NIL"]];

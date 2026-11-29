@@ -1,0 +1,1 @@
+window.csvPreview["chart-7-6.csv"]=[["Satisfaction rating", "Percentage"], ["Very good", "1%"], ["Good", "22%"], ["Average (Not bad)", "76%"], ["Bad", "1%"]];
