@@ -1,4 +1,8 @@
 (() => {
+  const fitDemo = document.querySelector('#video-demo video[data-mobile-poster]');
+  if (fitDemo && window.matchMedia('(max-width:680px)').matches) {
+    fitDemo.poster = fitDemo.dataset.mobilePoster;
+  }
   const datasets = JSON.parse(document.getElementById('gallery-data').textContent);
   const datasetButtons = [...document.querySelectorAll('[data-dataset]')];
   const sampleButtons = [...document.querySelectorAll('[data-example]')];
