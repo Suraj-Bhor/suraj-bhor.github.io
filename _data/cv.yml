@@ -12,8 +12,8 @@
   type: time_table
   contents:
     - title: Master's
-      institution: University of Tübingen, Tübingen , Germany
-      year: Oct 2021 - Mar 2024
+      institution: University of Tübingen, Tübingen, Germany
+      year: Oct 2021 - 2025
       description:
         - Master's in Quantitative Data Science Methods - Psychometrics, Econometrics and Machine Learning
     - title: Bachelor's
@@ -26,9 +26,14 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Research Engineer
+      institution: Max Planck Institute for Intelligent Systems, Tübingen, Germany
+      year: Mar 2025 - Present
+      description:
+        - Research software engineering in 3D human modeling and computer vision with the Perceiving Systems department.
     - title: Research Assistant
       institution: Max Planck Institute for Intelligent Systems, Tübingen, Germany
-      year: Jul 2022 - Present
+      year: Jul 2022 - Feb 2025
       description:
       - Working on 3D Computer vision for reconstructing 3D virtual humans that can perceive, learn and act in virtual 3D worlds.
       - Automating data processing workflows for 3D data organization and storage.

@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Suraj Bhor",
-    "label": "Master Student in Quantitative Data Science Methods",
+    "label": "Research Engineer at MPI-IS",
     "email": "",
     "phone": "",
     "summary": "An experienced professional with a strong background in data science, software engineering, and research. Specialized in 3D computer vision, machine learning, and data analysis with significant contributions in both academic and industrial settings.",
@@ -15,9 +15,16 @@
   "work": [
     {
       "name": "Max Planck Institute for Intelligent Systems",
+      "position": "Research Engineer",
+      "startDate": "2025-03",
+      "endDate": "Present",
+      "summary": "Research software engineering in 3D human modeling and computer vision with the Perceiving Systems department."
+    },
+    {
+      "name": "Max Planck Institute for Intelligent Systems",
       "position": "Research Assistant",
       "startDate": "2022-07",
-      "endDate": "Present",
+      "endDate": "2025-02",
       "summary": "Working on 3D Computer vision for reconstructing 3D virtual humans. Automating data processing workflows for 3D data organization and storage."
     },
     {
@@ -55,7 +62,7 @@
       "area": "Quantitative Data Science Methods - Psychometrics, Econometrics and Machine Learning",
       "studyType": "Master's",
       "startDate": "2021-10",
-      "endDate": "2024-03"
+      "endDate": "2025"
     },
     {
       "institution": "Pune Institute of Computer Technology",
